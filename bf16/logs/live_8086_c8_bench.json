@@ -1,0 +1,754 @@
+{
+  "health": {
+    "status": "ok",
+    "model": "Qwen4-35B-A3B",
+    "ready": true,
+    "model_name": "Qwen4-35B-A3B",
+    "precision": "bf16",
+    "spec_mode": "dflash2",
+    "max_ctx": 262144,
+    "slot_kv_cap": 98304,
+    "kv_slots": 8
+  },
+  "c8": [
+    {
+      "scenario": "general",
+      "peak_active": 8,
+      "eff_conc": 6.9,
+      "agg_steady_tps": 674.1,
+      "e2e_tps": 493.7,
+      "per_stream_tps": 78.5,
+      "mean_al": 1.93,
+      "ttft_p50_ms": 342.9,
+      "ttft_p95_ms": 581.5,
+      "itl_p50_ms": 23.2,
+      "itl_p95_ms": 24.9,
+      "total_gen": 2048,
+      "wall_s": 4.15,
+      "health_p50_ms": 19.46,
+      "health_max_ms": 31.43,
+      "hw": {
+        "samples": 83,
+        "mean_aip": 33.433734939759034,
+        "peak_aip": 41.0,
+        "mean_w": 213.7710843373494,
+        "peak_w": 245.0
+      },
+      "coherent_pass": "8/8",
+      "streams": [
+        {
+          "id": 0,
+          "pt": 59,
+          "gen": 256,
+          "ttft_ms": 104.9,
+          "dec_tps": 72.5,
+          "al": 1.932,
+          "coherent": true,
+          "preview": "# Engineering Brief: Orbital Station Thermal Radiator Systems\n\n## Purpose\nThis brief outlines critic"
+        },
+        {
+          "id": 1,
+          "pt": 61,
+          "gen": 256,
+          "ttft_ms": 173.3,
+          "dec_tps": 75.1,
+          "al": 1.992,
+          "coherent": true,
+          "preview": "**Engineering Brief: Deep-Sea Hydrothermal Vent Sensor Deployment**\n\n**1. Telemetry Calibration Prot"
+        },
+        {
+          "id": 2,
+          "pt": 58,
+          "gen": 256,
+          "ttft_ms": 378.4,
+          "dec_tps": 88.3,
+          "al": 2.217,
+          "coherent": true,
+          "preview": "**Engineering Brief: Distributed Consensus Lease Timer Architecture**\n\n**Objective**\nEstablish a rob"
+        },
+        {
+          "id": 3,
+          "pt": 61,
+          "gen": 256,
+          "ttft_ms": 446.8,
+          "dec_tps": 85.1,
+          "al": 2.073,
+          "coherent": true,
+          "preview": "**Engineering Brief: Superconducting Magnet Quench Protection Systems**\n\n**1. Executive Summary**\nQu"
+        },
+        {
+          "id": 4,
+          "pt": 59,
+          "gen": 256,
+          "ttft_ms": 514.0,
+          "dec_tps": 75.5,
+          "al": 1.689,
+          "coherent": true,
+          "preview": "**Engineering Brief: Acoustic Metamaterial Noise Barrier Systems**\n\n**Overview**\nAcoustic metamateri"
+        },
+        {
+          "id": 5,
+          "pt": 59,
+          "gen": 256,
+          "ttft_ms": 581.5,
+          "dec_tps": 83.1,
+          "al": 1.903,
+          "coherent": true,
+          "preview": "# Engineering Brief: Autonomous Underwater Glider Navigation\n\n## Overview\nAutonomous underwater glid"
+        },
+        {
+          "id": 6,
+          "pt": 61,
+          "gen": 256,
+          "ttft_ms": 239.3,
+          "dec_tps": 69.8,
+          "al": 1.689,
+          "coherent": true,
+          "preview": "# Engineering Brief #7: High-Voltage DC Submarine Cable Monitoring\n\n## Scope and Objective\n\nThis bri"
+        },
+        {
+          "id": 7,
+          "pt": 60,
+          "gen": 256,
+          "ttft_ms": 307.4,
+          "dec_tps": 78.3,
+          "al": 1.977,
+          "coherent": true,
+          "preview": "**Engineering Brief #8: Geothermal Binary-Cycle Turbine Maintenance**\n\n**Scope and Purpose**\nBinary-"
+        }
+      ]
+    },
+    {
+      "scenario": "code",
+      "peak_active": 8,
+      "eff_conc": 6.87,
+      "agg_steady_tps": 908.5,
+      "e2e_tps": 723.6,
+      "per_stream_tps": 107.9,
+      "mean_al": 2.87,
+      "ttft_p50_ms": 250.6,
+      "ttft_p95_ms": 434.9,
+      "itl_p50_ms": 24.8,
+      "itl_p95_ms": 26.3,
+      "total_gen": 2048,
+      "wall_s": 2.83,
+      "health_p50_ms": 24.56,
+      "health_max_ms": 37.69,
+      "hw": {
+        "samples": 56,
+        "mean_aip": 37.375,
+        "peak_aip": 43.0,
+        "mean_w": 235.5,
+        "peak_w": 262.0
+      },
+      "coherent_pass": "8/8",
+      "streams": [
+        {
+          "id": 0,
+          "pt": 70,
+          "gen": 256,
+          "ttft_ms": 66.8,
+          "dec_tps": 107.4,
+          "al": 3.185,
+          "coherent": true,
+          "preview": "```python\n\"\"\"RingBuffer: A fixed-capacity O(1) push/pop ring buffer implementation.\"\"\"\n\nfrom __futur"
+        },
+        {
+          "id": 1,
+          "pt": 65,
+          "gen": 256,
+          "ttft_ms": 119.3,
+          "dec_tps": 97.7,
+          "al": 2.695,
+          "coherent": true,
+          "preview": "```python\n\"\"\"Thread-safe token bucket rate limiter.\n\nA token bucket is a classic rate-limiting algor"
+        },
+        {
+          "id": 2,
+          "pt": 69,
+          "gen": 256,
+          "ttft_ms": 171.9,
+          "dec_tps": 116.3,
+          "al": 3.295,
+          "coherent": true,
+          "preview": "```python\n\"\"\"\nLruCache \u2013 an O(1) Least-Recently-Used cache backed by a doubly-linked list\nand a hash"
+        },
+        {
+          "id": 3,
+          "pt": 67,
+          "gen": 256,
+          "ttft_ms": 224.4,
+          "dec_tps": 109.6,
+          "al": 2.965,
+          "coherent": true,
+          "preview": "```python\n\"\"\"Indexed binary min-heap with decrease-key support.\n\nThis module provides a `MinHeap` cl"
+        },
+        {
+          "id": 4,
+          "pt": 65,
+          "gen": 256,
+          "ttft_ms": 276.7,
+          "dec_tps": 110.0,
+          "al": 2.92,
+          "coherent": true,
+          "preview": "```python\n\"\"\"\nTrieIndex: A prefix trie with wildcard lookup support.\n\nSupports insertion of strings,"
+        },
+        {
+          "id": 5,
+          "pt": 68,
+          "gen": 256,
+          "ttft_ms": 329.6,
+          "dec_tps": 102.2,
+          "al": 2.51,
+          "coherent": true,
+          "preview": "```python\n\"\"\"\nBloomFilter: A space-efficient probabilistic data structure for set membership testing"
+        },
+        {
+          "id": 6,
+          "pt": 68,
+          "gen": 256,
+          "ttft_ms": 381.9,
+          "dec_tps": 107.5,
+          "al": 2.649,
+          "coherent": true,
+          "preview": "```python\n\"\"\"Sliding window maximum tracker using a monotonic deque.\n\nThis module provides the `Slid"
+        },
+        {
+          "id": 7,
+          "pt": 71,
+          "gen": 256,
+          "ttft_ms": 434.9,
+          "dec_tps": 112.2,
+          "al": 2.745,
+          "coherent": true,
+          "preview": "```python\n\"\"\"\nCircuit Breaker Implementation\n==============================\n\nA thread-safe, three-st"
+        }
+      ]
+    },
+    {
+      "scenario": "json",
+      "peak_active": 8,
+      "eff_conc": 6.91,
+      "agg_steady_tps": 1626.4,
+      "e2e_tps": 1008.8,
+      "per_stream_tps": 174.2,
+      "mean_al": 4.0,
+      "ttft_p50_ms": 310.7,
+      "ttft_p95_ms": 540.6,
+      "itl_p50_ms": 19.5,
+      "itl_p95_ms": 21.2,
+      "total_gen": 2048,
+      "wall_s": 2.03,
+      "health_p50_ms": 23.14,
+      "health_max_ms": 64.06,
+      "hw": {
+        "samples": 41,
+        "mean_aip": 31.975609756097562,
+        "peak_aip": 46.0,
+        "mean_w": 215.4878048780488,
+        "peak_w": 270.0
+      },
+      "coherent_pass": "8/8",
+      "streams": [
+        {
+          "id": 0,
+          "pt": 369,
+          "gen": 256,
+          "ttft_ms": 80.6,
+          "dec_tps": 149.0,
+          "al": 3.984,
+          "coherent": true,
+          "preview": "```json\n{\n  \"service\": \"telemetry-node-00\",\n  \"version\": \"3.0.0\",\n  \"region\": \"us-west-2\",\n  \"replic"
+        },
+        {
+          "id": 1,
+          "pt": 369,
+          "gen": 256,
+          "ttft_ms": 146.3,
+          "dec_tps": 155.0,
+          "al": 4.0,
+          "coherent": true,
+          "preview": "```json\n{\n  \"service\": \"telemetry-node-01\",\n  \"version\": \"3.1.0\",\n  \"region\": \"us-east-1\",\n  \"replic"
+        },
+        {
+          "id": 2,
+          "pt": 369,
+          "gen": 256,
+          "ttft_ms": 212.0,
+          "dec_tps": 161.5,
+          "al": 4.0,
+          "coherent": true,
+          "preview": "```json\n{\n  \"service\": \"telemetry-node-02\",\n  \"version\": \"3.2.0\",\n  \"region\": \"eu-central-1\",\n  \"rep"
+        },
+        {
+          "id": 3,
+          "pt": 371,
+          "gen": 256,
+          "ttft_ms": 277.9,
+          "dec_tps": 168.6,
+          "al": 4.0,
+          "coherent": true,
+          "preview": "```json\n{\n  \"service\": \"telemetry-node-03\",\n  \"version\": \"3.3.0\",\n  \"region\": \"ap-northeast-1\",\n  \"r"
+        },
+        {
+          "id": 4,
+          "pt": 369,
+          "gen": 256,
+          "ttft_ms": 343.4,
+          "dec_tps": 176.3,
+          "al": 4.0,
+          "coherent": true,
+          "preview": "```json\n{\n  \"service\": \"telemetry-node-04\",\n  \"version\": \"3.4.0\",\n  \"region\": \"us-central-1\",\n  \"rep"
+        },
+        {
+          "id": 5,
+          "pt": 369,
+          "gen": 256,
+          "ttft_ms": 409.5,
+          "dec_tps": 184.8,
+          "al": 4.0,
+          "coherent": true,
+          "preview": "```json\n{\n  \"service\": \"telemetry-node-05\",\n  \"version\": \"3.5.0\",\n  \"region\": \"eu-west-1\",\n  \"replic"
+        },
+        {
+          "id": 6,
+          "pt": 370,
+          "gen": 256,
+          "ttft_ms": 475.1,
+          "dec_tps": 194.2,
+          "al": 4.0,
+          "coherent": true,
+          "preview": "```json\n{\n  \"service\": \"telemetry-node-06\",\n  \"version\": \"3.6.0\",\n  \"region\": \"ap-south-1\",\n  \"repli"
+        },
+        {
+          "id": 7,
+          "pt": 369,
+          "gen": 256,
+          "ttft_ms": 540.6,
+          "dec_tps": 204.5,
+          "al": 4.0,
+          "coherent": true,
+          "preview": "```json\n{\n  \"service\": \"telemetry-node-07\",\n  \"version\": \"3.7.0\",\n  \"region\": \"sa-east-1\",\n  \"replic"
+        }
+      ]
+    },
+    {
+      "scenario": "prose_qa",
+      "peak_active": 8,
+      "eff_conc": 7.17,
+      "agg_steady_tps": 641.5,
+      "e2e_tps": 499.7,
+      "per_stream_tps": 75.6,
+      "mean_al": 1.91,
+      "ttft_p50_ms": 295.0,
+      "ttft_p95_ms": 513.4,
+      "itl_p50_ms": 23.8,
+      "itl_p95_ms": 25.2,
+      "total_gen": 2048,
+      "wall_s": 4.1,
+      "health_p50_ms": 13.03,
+      "health_max_ms": 44.51,
+      "hw": {
+        "samples": 82,
+        "mean_aip": 34.63414634146341,
+        "peak_aip": 41.0,
+        "mean_w": 218.5487804878049,
+        "peak_w": 247.0
+      },
+      "coherent_pass": "8/8",
+      "streams": [
+        {
+          "id": 0,
+          "pt": 53,
+          "gen": 256,
+          "ttft_ms": 74.6,
+          "dec_tps": 71.0,
+          "al": 1.925,
+          "coherent": true,
+          "preview": "Canal lock networks emerged as the engineering keystone of nineteenth-century commercial transformat"
+        },
+        {
+          "id": 1,
+          "pt": 51,
+          "gen": 256,
+          "ttft_ms": 138.1,
+          "dec_tps": 77.0,
+          "al": 2.073,
+          "coherent": true,
+          "preview": "Before the eighteenth century, navigators at sea could estimate their latitude with reasonable confi"
+        },
+        {
+          "id": 2,
+          "pt": 50,
+          "gen": 256,
+          "ttft_ms": 200.8,
+          "dec_tps": 77.9,
+          "al": 2.065,
+          "coherent": true,
+          "preview": "Peano arithmetic grounds addition and multiplication in recursion from zero and successor because it"
+        },
+        {
+          "id": 3,
+          "pt": 52,
+          "gen": 256,
+          "ttft_ms": 264.0,
+          "dec_tps": 71.3,
+          "al": 1.778,
+          "coherent": true,
+          "preview": "Mountain snowpack functions as a vast, slow-release reservoir that fundamentally shapes the hydrolog"
+        },
+        {
+          "id": 4,
+          "pt": 50,
+          "gen": 256,
+          "ttft_ms": 326.1,
+          "dec_tps": 72.5,
+          "al": 1.778,
+          "coherent": true,
+          "preview": "Before the telegraph, railway timetables were local documents\u2014printed in one city, meaningless in th"
+        },
+        {
+          "id": 5,
+          "pt": 53,
+          "gen": 256,
+          "ttft_ms": 389.6,
+          "dec_tps": 78.9,
+          "al": 1.954,
+          "coherent": true,
+          "preview": "Botanical glasshouses emerged in the nineteenth century as one of the most consequential technologic"
+        },
+        {
+          "id": 6,
+          "pt": 49,
+          "gen": 256,
+          "ttft_ms": 451.0,
+          "dec_tps": 78.5,
+          "al": 1.896,
+          "coherent": true,
+          "preview": "Maritime trade guilds across medieval and early-modern Europe faced the perpetual challenge of maxim"
+        },
+        {
+          "id": 7,
+          "pt": 50,
+          "gen": 256,
+          "ttft_ms": 513.4,
+          "dec_tps": 78.0,
+          "al": 1.829,
+          "coherent": true,
+          "preview": "Alpine rail tunnels, carved through some of the most geologically unforgiving terrain on Earth, pres"
+        }
+      ]
+    },
+    {
+      "scenario": "doc_qa",
+      "peak_active": 8,
+      "eff_conc": 6.06,
+      "agg_steady_tps": 925.1,
+      "e2e_tps": 515.2,
+      "per_stream_tps": 93.3,
+      "mean_al": 2.95,
+      "ttft_p50_ms": 614.9,
+      "ttft_p95_ms": 1079.8,
+      "itl_p50_ms": 26.1,
+      "itl_p95_ms": 28.9,
+      "total_gen": 1741,
+      "wall_s": 3.38,
+      "health_p50_ms": 18.88,
+      "health_max_ms": 68.99,
+      "hw": {
+        "samples": 68,
+        "mean_aip": 38.75,
+        "peak_aip": 60.0,
+        "mean_w": 250.0,
+        "peak_w": 361.0
+      },
+      "coherent_pass": "8/8",
+      "streams": [
+        {
+          "id": 0,
+          "pt": 1928,
+          "gen": 256,
+          "ttft_ms": 149.9,
+          "dec_tps": 82.4,
+          "al": 2.932,
+          "coherent": true,
+          "preview": "Based on the **Verified Audit Block** contained within the archival specification, here are the requ"
+        },
+        {
+          "id": 1,
+          "pt": 1928,
+          "gen": 238,
+          "ttft_ms": 282.7,
+          "dec_tps": 81.8,
+          "al": 2.845,
+          "coherent": true,
+          "preview": "Based on the **VERIFIED AUDIT BLOCK** contained within the archival specification, here are the requ"
+        },
+        {
+          "id": 2,
+          "pt": 1928,
+          "gen": 244,
+          "ttft_ms": 415.5,
+          "dec_tps": 85.0,
+          "al": 2.733,
+          "coherent": true,
+          "preview": "Based on the provided archival specification, here are the extracted details and the operational che"
+        },
+        {
+          "id": 3,
+          "pt": 1928,
+          "gen": 199,
+          "ttft_ms": 548.4,
+          "dec_tps": 86.5,
+          "al": 3.0,
+          "coherent": true,
+          "preview": "Based on the **Verified Audit Block** contained within the archival specification:\n\n1.  **Audit Veri"
+        },
+        {
+          "id": 4,
+          "pt": 1928,
+          "gen": 182,
+          "ttft_ms": 681.4,
+          "dec_tps": 94.5,
+          "al": 3.155,
+          "coherent": true,
+          "preview": "Based on the **Verified Audit Block** contained within the archival specification, here are the requ"
+        },
+        {
+          "id": 5,
+          "pt": 1928,
+          "gen": 208,
+          "ttft_ms": 813.9,
+          "dec_tps": 98.7,
+          "al": 3.0,
+          "coherent": true,
+          "preview": "Based on the **Verified Audit Block** contained within the archival specification, here are the requ"
+        },
+        {
+          "id": 6,
+          "pt": 1928,
+          "gen": 199,
+          "ttft_ms": 946.9,
+          "dec_tps": 103.4,
+          "al": 2.956,
+          "coherent": true,
+          "preview": "Based on the **Verified Audit Block** contained within the archival specification:\n\n1.  **Audit Veri"
+        },
+        {
+          "id": 7,
+          "pt": 1928,
+          "gen": 215,
+          "ttft_ms": 1079.8,
+          "dec_tps": 114.2,
+          "al": 3.0,
+          "coherent": true,
+          "preview": "Based on the **Verified Audit Block** contained within the archival specification:\n\n1.  **Audit Veri"
+        }
+      ]
+    },
+    {
+      "scenario": "math_logic",
+      "peak_active": 8,
+      "eff_conc": 7.1,
+      "agg_steady_tps": 1161.1,
+      "e2e_tps": 897.4,
+      "per_stream_tps": 132.0,
+      "mean_al": 3.31,
+      "ttft_p50_ms": 256.5,
+      "ttft_p95_ms": 446.8,
+      "itl_p50_ms": 23.2,
+      "itl_p95_ms": 24.9,
+      "total_gen": 2048,
+      "wall_s": 2.28,
+      "health_p50_ms": 23.39,
+      "health_max_ms": 47.99,
+      "hw": {
+        "samples": 45,
+        "mean_aip": 37.46666666666667,
+        "peak_aip": 44.0,
+        "mean_w": 233.33333333333334,
+        "peak_w": 261.0
+      },
+      "coherent_pass": "8/8",
+      "streams": [
+        {
+          "id": 0,
+          "pt": 92,
+          "gen": 256,
+          "ttft_ms": 66.4,
+          "dec_tps": 118.0,
+          "al": 3.241,
+          "coherent": true,
+          "preview": "We need to compute:\n\n(a) Total batches: 4 accelerators \u00d7 10 batches/min \u00d7 30 min = 1200 batches.\n\n(b"
+        },
+        {
+          "id": 1,
+          "pt": 92,
+          "gen": 256,
+          "ttft_ms": 120.9,
+          "dec_tps": 122.0,
+          "al": 3.269,
+          "coherent": true,
+          "preview": "We need to compute:\n\n(a) Total batches: 5 accelerators \u00d7 12 batches/min \u00d7 35 min = 5 \u00d7 12 = 60 batch"
+        },
+        {
+          "id": 2,
+          "pt": 92,
+          "gen": 256,
+          "ttft_ms": 175.3,
+          "dec_tps": 129.3,
+          "al": 3.427,
+          "coherent": true,
+          "preview": "We need to compute:\n\n(a) Total batches: 6 accelerators \u00d7 14 batches/min \u00d7 40 min = 6 \u00d7 14 = 84 batch"
+        },
+        {
+          "id": 3,
+          "pt": 92,
+          "gen": 256,
+          "ttft_ms": 229.4,
+          "dec_tps": 131.3,
+          "al": 3.355,
+          "coherent": true,
+          "preview": "We need to compute:\n\n7 accelerators \u00d7 16 batches/min each = 112 batches/min. Over 45 minutes: 112 \u00d7 "
+        },
+        {
+          "id": 4,
+          "pt": 92,
+          "gen": 256,
+          "ttft_ms": 283.7,
+          "dec_tps": 133.7,
+          "al": 3.325,
+          "coherent": true,
+          "preview": "We need to compute:\n\n(a) Total batches: 8 accelerators \u00d7 18 batches/min \u00d7 50 min = 8 \u00d7 18 = 144 batc"
+        },
+        {
+          "id": 5,
+          "pt": 92,
+          "gen": 256,
+          "ttft_ms": 338.3,
+          "dec_tps": 136.3,
+          "al": 3.282,
+          "coherent": true,
+          "preview": "We need to compute:\n\n(a) Total batches: 9 accelerators \u00d7 20 batches/min \u00d7 55 min = 9 \u00d7 20 = 180 batc"
+        },
+        {
+          "id": 6,
+          "pt": 93,
+          "gen": 256,
+          "ttft_ms": 392.3,
+          "dec_tps": 137.2,
+          "al": 3.198,
+          "coherent": true,
+          "preview": "We need to compute:\n\n(a) Total batches: 10 accelerators \u00d7 22 batches/min \u00d7 60 min = 13,200 batches.\n"
+        },
+        {
+          "id": 7,
+          "pt": 93,
+          "gen": 256,
+          "ttft_ms": 446.8,
+          "dec_tps": 148.1,
+          "al": 3.395,
+          "coherent": true,
+          "preview": "We need to compute:\n\n(a) Total batches: 11 accelerators \u00d7 24 batches/min \u00d7 65 min = 11 \u00d7 24 = 264 ba"
+        }
+      ]
+    }
+  ],
+  "c1": [
+    {
+      "id": "c1_json",
+      "label": "Structured JSON (C=1)",
+      "prompt_tokens": 369,
+      "gen_tokens": 128,
+      "ttft_ms": 67.6,
+      "pf_tps": 5457.0,
+      "dec_tps": 507.4,
+      "al": 7.938,
+      "pass": true,
+      "hw": {
+        "samples": 7,
+        "mean_aip": 29.714285714285715,
+        "peak_aip": 41.0,
+        "mean_w": 194.14285714285714,
+        "peak_w": 258.0
+      },
+      "preview": "```json\n{\n  \"service\": \"telemetry-node-00\",\n  \"version\": \"3.0.0\",\n  \"region\": \"us-west-2\",\n  \"replicas\": 10,\n  \"autoscal"
+    },
+    {
+      "id": "c1_code",
+      "label": "Python Code (C=1)",
+      "prompt_tokens": 70,
+      "gen_tokens": 128,
+      "ttft_ms": 54.2,
+      "pf_tps": 1292.0,
+      "dec_tps": 275.6,
+      "al": 4.094,
+      "pass": true,
+      "hw": {
+        "samples": 10,
+        "mean_aip": 32.1,
+        "peak_aip": 38.0,
+        "mean_w": 198.4,
+        "peak_w": 220.0
+      },
+      "preview": "```python\n\"\"\"RingBuffer: A fixed-capacity O(1) push/pop ring buffer implementation.\"\"\"\n\nfrom __future__ import annotatio"
+    },
+    {
+      "id": "c1_math",
+      "label": "Math & Logic (C=1)",
+      "prompt_tokens": 92,
+      "gen_tokens": 128,
+      "ttft_ms": 56.1,
+      "pf_tps": 1639.3,
+      "dec_tps": 313.9,
+      "al": 4.571,
+      "pass": true,
+      "hw": {
+        "samples": 10,
+        "mean_aip": 30.4,
+        "peak_aip": 40.0,
+        "mean_w": 197.2,
+        "peak_w": 245.0
+      },
+      "preview": "We need to compute:\n\n(a) Total batches: 4 accelerators \u00d7 10 batches/min \u00d7 30 min = 1200 batches.\n\n(b) Energy: 4 \u00d7 400 W "
+    },
+    {
+      "id": "c1_8k_needle",
+      "label": "8K Prefill + Needle (C=1)",
+      "prompt_tokens": 7695,
+      "gen_tokens": 72,
+      "ttft_ms": 451.4,
+      "pf_tps": 17045.1,
+      "dec_tps": 193.3,
+      "al": 3.217,
+      "pass": true,
+      "hw": {
+        "samples": 17,
+        "mean_aip": 43.588235294117645,
+        "peak_aip": 67.0,
+        "mean_w": 271.4117647058824,
+        "peak_w": 403.0
+      },
+      "preview": "Based on the **[VERIFIED AUDIT BLOCK]** embedded in the specification:\n\n1. **Audit Verification Code:** `ALPHA-7492-OMEG"
+    },
+    {
+      "id": "c1_200k_needle",
+      "label": "200K Needle Recall (C=1)",
+      "prompt_tokens": 199627,
+      "gen_tokens": 72,
+      "ttft_ms": 23614.4,
+      "pf_tps": 8453.6,
+      "dec_tps": 179.9,
+      "al": 3.083,
+      "pass": true,
+      "hw": {
+        "samples": 479,
+        "mean_aip": 44.27974947807933,
+        "peak_aip": 71.0,
+        "mean_w": 275.70146137787054,
+        "peak_w": 437.0
+      },
+      "preview": "Based on the provided Archival Operations Specification, here are the requested details:\n\n1.  **Audit Verification Code:"
+    }
+  ]
+}

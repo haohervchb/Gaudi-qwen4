@@ -1,0 +1,2067 @@
+{
+  "lengths": [
+    512,
+    1024,
+    2048,
+    4096,
+    8192,
+    16384,
+    32768,
+    65536,
+    131072
+  ],
+  "records": [
+    {
+      "target_len": 512,
+      "workload_id": "general",
+      "workload_name": "General",
+      "effort": "off",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 449,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 49,
+        "spec_accepted": 80,
+        "spec_proposed": 343,
+        "ttft_ms": 1113.14,
+        "decode_ms": 818.82,
+        "total_ms": 2004.78,
+        "mean_accept_len": 2.633,
+        "decode_tok_s": 155.1
+      },
+      "wall_ttft_ms": 1159.88,
+      "wall_total_ms": 2052.35,
+      "text_preview": "Based on the multi-domain field notes provided, here is a structured engineering brief synthesizing the cross-domain operational principles. Despite the disparate subject matters (",
+      "pf_hw": {
+        "samples": 22,
+        "mean_aip": 2.0454545454545454,
+        "peak_aip": 30.0,
+        "mean_w": 101.45454545454545,
+        "peak_w": 206.0
+      },
+      "dec_hw": {
+        "samples": 18,
+        "mean_aip": 20.72222222222222,
+        "peak_aip": 32.0,
+        "mean_w": 175.27777777777777,
+        "peak_w": 195.0
+      }
+    },
+    {
+      "target_len": 512,
+      "workload_id": "code",
+      "workload_name": "Code",
+      "effort": "off",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 442,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 29,
+        "spec_accepted": 98,
+        "spec_proposed": 203,
+        "ttft_ms": 149.59,
+        "decode_ms": 459.44,
+        "total_ms": 681.09,
+        "mean_accept_len": 4.379,
+        "decode_tok_s": 276.4
+      },
+      "wall_ttft_ms": 156.62,
+      "wall_total_ms": 689.15,
+      "text_preview": "```python\n\"\"\"\ntelemetry_pipeline.py\n=====================\nSelf-contained Python 3.12 module providing:\n\n* A typed ``@dataclass`` record parser for the telemetry schema.\n* A ring-bu",
+      "pf_hw": {
+        "samples": 3,
+        "mean_aip": 21.0,
+        "peak_aip": 35.0,
+        "mean_w": 168.66666666666666,
+        "peak_w": 221.0
+      },
+      "dec_hw": {
+        "samples": 11,
+        "mean_aip": 25.727272727272727,
+        "peak_aip": 34.0,
+        "mean_w": 175.72727272727272,
+        "peak_w": 198.0
+      }
+    },
+    {
+      "target_len": 512,
+      "workload_id": "json",
+      "workload_name": "Structured JSON",
+      "effort": "off",
+      "check": "JSON=OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 463,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 16,
+        "spec_accepted": 111,
+        "spec_proposed": 112,
+        "ttft_ms": 108.0,
+        "decode_ms": 245.47,
+        "total_ms": 399.43,
+        "mean_accept_len": 7.938,
+        "decode_tok_s": 517.4
+      },
+      "wall_ttft_ms": 113.97,
+      "wall_total_ms": 406.66,
+      "text_preview": "```json\n{\n  \"service\": \"telemetry-ingestor\",\n  \"version\": \"3.0.0\",\n  \"region\": \"us-west-2\",\n  \"replicas\": 12,\n  \"autoscaling\": {\n    \"enabled\": true,\n    \"min_replicas\": 4,\n    \"ma",
+      "pf_hw": {
+        "samples": 2,
+        "mean_aip": 20.0,
+        "peak_aip": 40.0,
+        "mean_w": 173.0,
+        "peak_w": 247.0
+      },
+      "dec_hw": {
+        "samples": 6,
+        "mean_aip": 22.5,
+        "peak_aip": 34.0,
+        "mean_w": 181.66666666666666,
+        "peak_w": 206.0
+      }
+    },
+    {
+      "target_len": 512,
+      "workload_id": "prose_qa",
+      "workload_name": "Prose & QA",
+      "effort": "off",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 480,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 48,
+        "spec_accepted": 80,
+        "spec_proposed": 336,
+        "ttft_ms": 123.04,
+        "decode_ms": 737.89,
+        "total_ms": 908.53,
+        "mean_accept_len": 2.667,
+        "decode_tok_s": 172.1
+      },
+      "wall_ttft_ms": 129.2,
+      "wall_total_ms": 915.35,
+      "text_preview": "## Feedback Loops in Complex Systems: Lessons from the Historical & Systems Anthology\n\nThe anthology reveals a recurring architecture of feedback loops operating across centuries, ",
+      "pf_hw": {
+        "samples": 2,
+        "mean_aip": 16.5,
+        "peak_aip": 33.0,
+        "mean_w": 162.0,
+        "peak_w": 219.0
+      },
+      "dec_hw": {
+        "samples": 16,
+        "mean_aip": 25.875,
+        "peak_aip": 33.0,
+        "mean_w": 187.0,
+        "peak_w": 200.0
+      }
+    },
+    {
+      "target_len": 512,
+      "workload_id": "doc_qa",
+      "workload_name": "Doc QA",
+      "effort": "off",
+      "check": "NEEDLE=PASS",
+      "stats": {
+        "finish_reason": "stop",
+        "prompt_tokens": 462,
+        "cached_tokens": 0,
+        "completion_tokens": 75,
+        "spec_steps": 15,
+        "spec_accepted": 62,
+        "spec_proposed": 105,
+        "ttft_ms": 94.18,
+        "decode_ms": 234.17,
+        "total_ms": 375.65,
+        "mean_accept_len": 5.133,
+        "decode_tok_s": 316.0
+      },
+      "wall_ttft_ms": 100.17,
+      "wall_total_ms": 382.68,
+      "text_preview": "Based on the **VERIFIED AUDIT BLOCK** in the specification:\n\n1. **Audit Verification Code:** `ALPHA-7492-OMEGA`\n2. **Escalation SLA Window:** 15 minutes\n3. **Failover Procedure:** ",
+      "pf_hw": {
+        "samples": 2,
+        "mean_aip": 19.0,
+        "peak_aip": 38.0,
+        "mean_w": 181.5,
+        "peak_w": 248.0
+      },
+      "dec_hw": {
+        "samples": 6,
+        "mean_aip": 25.0,
+        "peak_aip": 33.0,
+        "mean_w": 178.66666666666666,
+        "peak_w": 201.0
+      }
+    },
+    {
+      "target_len": 512,
+      "workload_id": "math_logic",
+      "workload_name": "Math & Logic",
+      "effort": "high",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 489,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 37,
+        "spec_accepted": 95,
+        "spec_proposed": 259,
+        "ttft_ms": 111.78,
+        "decode_ms": 564.16,
+        "total_ms": 721.97,
+        "mean_accept_len": 3.568,
+        "decode_tok_s": 225.1
+      },
+      "wall_ttft_ms": 117.46,
+      "wall_total_ms": 728.63,
+      "text_preview": "We need to solve the problem, and also there's a hint about \"Reference Performance Modeling Lemmas\" \u2014 these are worked lemmas with patterns. The lemmas seem to be a distractor / or",
+      "pf_hw": {
+        "samples": 2,
+        "mean_aip": 17.5,
+        "peak_aip": 35.0,
+        "mean_w": 170.0,
+        "peak_w": 228.0
+      },
+      "dec_hw": {
+        "samples": 13,
+        "mean_aip": 28.307692307692307,
+        "peak_aip": 34.0,
+        "mean_w": 189.23076923076923,
+        "peak_w": 200.0
+      }
+    },
+    {
+      "target_len": 1024,
+      "workload_id": "general",
+      "workload_name": "General",
+      "effort": "off",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 976,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 49,
+        "spec_accepted": 78,
+        "spec_proposed": 343,
+        "ttft_ms": 131.21,
+        "decode_ms": 753.92,
+        "total_ms": 940.75,
+        "mean_accept_len": 2.592,
+        "decode_tok_s": 168.5
+      },
+      "wall_ttft_ms": 137.66,
+      "wall_total_ms": 948.17,
+      "text_preview": "Based on the empirical data provided in Notes 1 through 14, the following engineering brief synthesizes cross-domain operational principles. Despite the vast differences in subject",
+      "pf_hw": {
+        "samples": 2,
+        "mean_aip": 20.5,
+        "peak_aip": 41.0,
+        "mean_w": 216.0,
+        "peak_w": 254.0
+      },
+      "dec_hw": {
+        "samples": 17,
+        "mean_aip": 27.41176470588235,
+        "peak_aip": 34.0,
+        "mean_w": 193.11764705882354,
+        "peak_w": 236.0
+      }
+    },
+    {
+      "target_len": 1024,
+      "workload_id": "code",
+      "workload_name": "Code",
+      "effort": "off",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 915,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 28,
+        "spec_accepted": 103,
+        "spec_proposed": 196,
+        "ttft_ms": 120.3,
+        "decode_ms": 426.61,
+        "total_ms": 600.74,
+        "mean_accept_len": 4.679,
+        "decode_tok_s": 297.7
+      },
+      "wall_ttft_ms": 126.77,
+      "wall_total_ms": 609.3,
+      "text_preview": "```python\n\"\"\"\ntelemetry_pipeline.py \u2014 Self-contained telemetry pipeline module.\n\nImplements:\n  \u2022 A typed @dataclass record parser with schema validation\n  \u2022 A ring-buffer aggregato",
+      "pf_hw": {
+        "samples": 2,
+        "mean_aip": 39.0,
+        "peak_aip": 45.0,
+        "mean_w": 248.0,
+        "peak_w": 269.0
+      },
+      "dec_hw": {
+        "samples": 10,
+        "mean_aip": 27.4,
+        "peak_aip": 33.0,
+        "mean_w": 185.2,
+        "peak_w": 202.0
+      }
+    },
+    {
+      "target_len": 1024,
+      "workload_id": "json",
+      "workload_name": "Structured JSON",
+      "effort": "off",
+      "check": "JSON=OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 985,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 16,
+        "spec_accepted": 111,
+        "spec_proposed": 112,
+        "ttft_ms": 123.61,
+        "decode_ms": 245.29,
+        "total_ms": 425.23,
+        "mean_accept_len": 7.938,
+        "decode_tok_s": 517.8
+      },
+      "wall_ttft_ms": 142.81,
+      "wall_total_ms": 445.92,
+      "text_preview": "```json\n{\n  \"service\": \"telemetry-ingestor\",\n  \"version\": \"3.0.0\",\n  \"region\": \"us-west-2\",\n  \"replicas\": 12,\n  \"autoscaling\": {\n    \"enabled\": true,\n    \"min_replicas\": 4,\n    \"ma",
+      "pf_hw": {
+        "samples": 3,
+        "mean_aip": 34.333333333333336,
+        "peak_aip": 44.0,
+        "mean_w": 211.0,
+        "peak_w": 272.0
+      },
+      "dec_hw": {
+        "samples": 5,
+        "mean_aip": 25.8,
+        "peak_aip": 35.0,
+        "mean_w": 180.0,
+        "peak_w": 204.0
+      }
+    },
+    {
+      "target_len": 1024,
+      "workload_id": "prose_qa",
+      "workload_name": "Prose & QA",
+      "effort": "off",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 1018,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 45,
+        "spec_accepted": 84,
+        "spec_proposed": 315,
+        "ttft_ms": 116.41,
+        "decode_ms": 693.89,
+        "total_ms": 871.25,
+        "mean_accept_len": 2.867,
+        "decode_tok_s": 183.0
+      },
+      "wall_ttft_ms": 126.54,
+      "wall_total_ms": 883.12,
+      "text_preview": "## Feedback Loops in the Historical Record: An Analysis of the Anthology\n\nThe anthology reveals a striking structural pattern: five institutional domains\u2014maritime trade guilds, alp",
+      "pf_hw": {
+        "samples": 3,
+        "mean_aip": 35.666666666666664,
+        "peak_aip": 44.0,
+        "mean_w": 243.33333333333334,
+        "peak_w": 263.0
+      },
+      "dec_hw": {
+        "samples": 15,
+        "mean_aip": 29.466666666666665,
+        "peak_aip": 33.0,
+        "mean_w": 188.4,
+        "peak_w": 201.0
+      }
+    },
+    {
+      "target_len": 1024,
+      "workload_id": "doc_qa",
+      "workload_name": "Doc QA",
+      "effort": "off",
+      "check": "NEEDLE=PASS",
+      "stats": {
+        "finish_reason": "stop",
+        "prompt_tokens": 988,
+        "cached_tokens": 0,
+        "completion_tokens": 81,
+        "spec_steps": 13,
+        "spec_accepted": 70,
+        "spec_proposed": 91,
+        "ttft_ms": 108.21,
+        "decode_ms": 205.18,
+        "total_ms": 372.22,
+        "mean_accept_len": 6.385,
+        "decode_tok_s": 389.9
+      },
+      "wall_ttft_ms": 120.37,
+      "wall_total_ms": 385.35,
+      "text_preview": "Based on the **VERIFIED AUDIT BLOCK** embedded in the specification:\n\n1. **Audit Verification Code:** `ALPHA-7492-OMEGA`\n\n2. **Escalation SLA Window:** 15 minutes\n\n3. **Failover Pr",
+      "pf_hw": {
+        "samples": 2,
+        "mean_aip": 34.5,
+        "peak_aip": 45.0,
+        "mean_w": 230.5,
+        "peak_w": 279.0
+      },
+      "dec_hw": {
+        "samples": 6,
+        "mean_aip": 24.333333333333332,
+        "peak_aip": 34.0,
+        "mean_w": 179.83333333333334,
+        "peak_w": 208.0
+      }
+    },
+    {
+      "target_len": 1024,
+      "workload_id": "math_logic",
+      "workload_name": "Math & Logic",
+      "effort": "high",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 1000,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 22,
+        "spec_accepted": 112,
+        "spec_proposed": 154,
+        "ttft_ms": 116.05,
+        "decode_ms": 338.96,
+        "total_ms": 513.09,
+        "mean_accept_len": 6.091,
+        "decode_tok_s": 374.7
+      },
+      "wall_ttft_ms": 123.95,
+      "wall_total_ms": 521.84,
+      "text_preview": "We need to solve the problem. Let's parse.\n\nCluster: 8 accelerators. Each accelerator processes 12 batches per minute at 450 W during peak compute and 90 W idle.\n\nJob runs 40 minut",
+      "pf_hw": {
+        "samples": 2,
+        "mean_aip": 37.5,
+        "peak_aip": 45.0,
+        "mean_w": 237.5,
+        "peak_w": 264.0
+      },
+      "dec_hw": {
+        "samples": 8,
+        "mean_aip": 22.375,
+        "peak_aip": 33.0,
+        "mean_w": 183.625,
+        "peak_w": 202.0
+      }
+    },
+    {
+      "target_len": 2048,
+      "workload_id": "general",
+      "workload_name": "General",
+      "effort": "off",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 2032,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 52,
+        "spec_accepted": 76,
+        "spec_proposed": 364,
+        "ttft_ms": 253.51,
+        "decode_ms": 810.43,
+        "total_ms": 1145.4,
+        "mean_accept_len": 2.462,
+        "decode_tok_s": 156.7
+      },
+      "wall_ttft_ms": 261.63,
+      "wall_total_ms": 1154.49,
+      "text_preview": "Based on the empirical logs provided in the Multi-Domain Systems Field Notes, the following engineering brief synthesizes the operational principles across these disparate discipli",
+      "pf_hw": {
+        "samples": 5,
+        "mean_aip": 25.2,
+        "peak_aip": 48.0,
+        "mean_w": 201.8,
+        "peak_w": 304.0
+      },
+      "dec_hw": {
+        "samples": 18,
+        "mean_aip": 29.166666666666668,
+        "peak_aip": 48.0,
+        "mean_w": 190.5,
+        "peak_w": 266.0
+      }
+    },
+    {
+      "target_len": 2048,
+      "workload_id": "code",
+      "workload_name": "Code",
+      "effort": "off",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 2005,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 34,
+        "spec_accepted": 99,
+        "spec_proposed": 238,
+        "ttft_ms": 171.3,
+        "decode_ms": 522.34,
+        "total_ms": 774.79,
+        "mean_accept_len": 3.912,
+        "decode_tok_s": 243.1
+      },
+      "wall_ttft_ms": 179.53,
+      "wall_total_ms": 783.8,
+      "text_preview": "```python\n\"\"\"\ntelemetry_pipeline.py\n=====================\nSelf-contained Python 3.12 module providing:\n\n* A typed ``@dataclass`` record parser for the telemetry schema.\n* A ring-bu",
+      "pf_hw": {
+        "samples": 4,
+        "mean_aip": 36.0,
+        "peak_aip": 51.0,
+        "mean_w": 260.75,
+        "peak_w": 301.0
+      },
+      "dec_hw": {
+        "samples": 12,
+        "mean_aip": 26.75,
+        "peak_aip": 34.0,
+        "mean_w": 181.41666666666666,
+        "peak_w": 202.0
+      }
+    },
+    {
+      "target_len": 2048,
+      "workload_id": "json",
+      "workload_name": "Structured JSON",
+      "effort": "off",
+      "check": "JSON=OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 2034,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 16,
+        "spec_accepted": 111,
+        "spec_proposed": 112,
+        "ttft_ms": 172.33,
+        "decode_ms": 249.11,
+        "total_ms": 500.48,
+        "mean_accept_len": 7.938,
+        "decode_tok_s": 509.8
+      },
+      "wall_ttft_ms": 179.92,
+      "wall_total_ms": 509.36,
+      "text_preview": "```json\n{\n  \"service\": \"telemetry-ingestor\",\n  \"version\": \"3.0.0\",\n  \"region\": \"us-west-2\",\n  \"replicas\": 12,\n  \"autoscaling\": {\n    \"enabled\": true,\n    \"min_replicas\": 4,\n    \"ma",
+      "pf_hw": {
+        "samples": 4,
+        "mean_aip": 35.75,
+        "peak_aip": 49.0,
+        "mean_w": 253.5,
+        "peak_w": 302.0
+      },
+      "dec_hw": {
+        "samples": 6,
+        "mean_aip": 21.833333333333332,
+        "peak_aip": 33.0,
+        "mean_w": 170.0,
+        "peak_w": 202.0
+      }
+    },
+    {
+      "target_len": 2048,
+      "workload_id": "prose_qa",
+      "workload_name": "Prose & QA",
+      "effort": "off",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 2039,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 57,
+        "spec_accepted": 70,
+        "spec_proposed": 399,
+        "ttft_ms": 167.82,
+        "decode_ms": 889.42,
+        "total_ms": 1148.24,
+        "mean_accept_len": 2.228,
+        "decode_tok_s": 142.8
+      },
+      "wall_ttft_ms": 176.15,
+      "wall_total_ms": 1156.73,
+      "text_preview": "The anthology reveals a deeply structured pattern of cyclical recurrence that is the hallmark of feedback loops in complex systems. Five thematic domains\u2014maritime trade, alpine rai",
+      "pf_hw": {
+        "samples": 3,
+        "mean_aip": 47.0,
+        "peak_aip": 51.0,
+        "mean_w": 287.6666666666667,
+        "peak_w": 313.0
+      },
+      "dec_hw": {
+        "samples": 20,
+        "mean_aip": 28.1,
+        "peak_aip": 33.0,
+        "mean_w": 184.0,
+        "peak_w": 198.0
+      }
+    },
+    {
+      "target_len": 2048,
+      "workload_id": "doc_qa",
+      "workload_name": "Doc QA",
+      "effort": "off",
+      "check": "NEEDLE=PASS",
+      "stats": {
+        "finish_reason": "stop",
+        "prompt_tokens": 2044,
+        "cached_tokens": 0,
+        "completion_tokens": 72,
+        "spec_steps": 13,
+        "spec_accepted": 61,
+        "spec_proposed": 91,
+        "ttft_ms": 176.53,
+        "decode_ms": 206.93,
+        "total_ms": 475.47,
+        "mean_accept_len": 5.692,
+        "decode_tok_s": 343.1
+      },
+      "wall_ttft_ms": 184.38,
+      "wall_total_ms": 484.16,
+      "text_preview": "Based on the **VERIFIED AUDIT BLOCK** in the specification:\n\n1. **Audit Verification Code:** ALPHA-7492-OMEGA\n\n2. **Escalation SLA Window:** 15 minutes\n\n3. **Failover Procedure:** ",
+      "pf_hw": {
+        "samples": 4,
+        "mean_aip": 36.0,
+        "peak_aip": 50.0,
+        "mean_w": 252.25,
+        "peak_w": 308.0
+      },
+      "dec_hw": {
+        "samples": 6,
+        "mean_aip": 23.833333333333332,
+        "peak_aip": 33.0,
+        "mean_w": 163.66666666666666,
+        "peak_w": 203.0
+      }
+    },
+    {
+      "target_len": 2048,
+      "workload_id": "math_logic",
+      "workload_name": "Math & Logic",
+      "effort": "high",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 2016,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 20,
+        "spec_accepted": 107,
+        "spec_proposed": 140,
+        "ttft_ms": 182.79,
+        "decode_ms": 312.57,
+        "total_ms": 583.0,
+        "mean_accept_len": 6.35,
+        "decode_tok_s": 406.3
+      },
+      "wall_ttft_ms": 190.08,
+      "wall_total_ms": 591.13,
+      "text_preview": "We need to compute total batches processed and total energy.\n\nGiven: 8 accelerators. Each processes 12 batches per minute at 450 W peak, 90 W idle. Job runs 40 minutes at 75% duty ",
+      "pf_hw": {
+        "samples": 3,
+        "mean_aip": 32.333333333333336,
+        "peak_aip": 49.0,
+        "mean_w": 240.0,
+        "peak_w": 306.0
+      },
+      "dec_hw": {
+        "samples": 9,
+        "mean_aip": 23.444444444444443,
+        "peak_aip": 33.0,
+        "mean_w": 180.66666666666666,
+        "peak_w": 199.0
+      }
+    },
+    {
+      "target_len": 4096,
+      "workload_id": "general",
+      "workload_name": "General",
+      "effort": "off",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 4078,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 44,
+        "spec_accepted": 83,
+        "spec_proposed": 308,
+        "ttft_ms": 325.64,
+        "decode_ms": 679.65,
+        "total_ms": 1115.98,
+        "mean_accept_len": 2.886,
+        "decode_tok_s": 186.9
+      },
+      "wall_ttft_ms": 335.64,
+      "wall_total_ms": 1127.09,
+      "text_preview": "Based on the empirical logs provided in the Multi-Domain Systems Field Notes, the following engineering brief has been synthesized. This document abstracts the operational principl",
+      "pf_hw": {
+        "samples": 6,
+        "mean_aip": 39.166666666666664,
+        "peak_aip": 56.0,
+        "mean_w": 256.1666666666667,
+        "peak_w": 325.0
+      },
+      "dec_hw": {
+        "samples": 16,
+        "mean_aip": 26.9375,
+        "peak_aip": 52.0,
+        "mean_w": 186.9375,
+        "peak_w": 284.0
+      }
+    },
+    {
+      "target_len": 4096,
+      "workload_id": "code",
+      "workload_name": "Code",
+      "effort": "off",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 4086,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 31,
+        "spec_accepted": 100,
+        "spec_proposed": 217,
+        "ttft_ms": 283.44,
+        "decode_ms": 471.21,
+        "total_ms": 862.94,
+        "mean_accept_len": 4.226,
+        "decode_tok_s": 269.5
+      },
+      "wall_ttft_ms": 293.17,
+      "wall_total_ms": 873.58,
+      "text_preview": "```python\n\"\"\"\ntelemetry_pipeline.py\n\nA self-contained Python 3.12 module that:\n  1. Defines a typed `@dataclass` for telemetry records.\n  2. Implements a ring-buffer aggregator wit",
+      "pf_hw": {
+        "samples": 5,
+        "mean_aip": 51.0,
+        "peak_aip": 55.0,
+        "mean_w": 313.0,
+        "peak_w": 338.0
+      },
+      "dec_hw": {
+        "samples": 12,
+        "mean_aip": 25.25,
+        "peak_aip": 33.0,
+        "mean_w": 177.16666666666666,
+        "peak_w": 200.0
+      }
+    },
+    {
+      "target_len": 4096,
+      "workload_id": "json",
+      "workload_name": "Structured JSON",
+      "effort": "off",
+      "check": "JSON=OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 4064,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 16,
+        "spec_accepted": 111,
+        "spec_proposed": 112,
+        "ttft_ms": 290.9,
+        "decode_ms": 247.34,
+        "total_ms": 644.44,
+        "mean_accept_len": 7.938,
+        "decode_tok_s": 513.5
+      },
+      "wall_ttft_ms": 300.25,
+      "wall_total_ms": 654.9,
+      "text_preview": "```json\n{\n  \"service\": \"telemetry-ingestor\",\n  \"version\": \"3.0.0\",\n  \"region\": \"us-west-2\",\n  \"replicas\": 12,\n  \"autoscaling\": {\n    \"enabled\": true,\n    \"min_replicas\": 4,\n    \"ma",
+      "pf_hw": {
+        "samples": 6,
+        "mean_aip": 42.833333333333336,
+        "peak_aip": 56.0,
+        "mean_w": 267.0,
+        "peak_w": 321.0
+      },
+      "dec_hw": {
+        "samples": 7,
+        "mean_aip": 20.857142857142858,
+        "peak_aip": 33.0,
+        "mean_w": 175.71428571428572,
+        "peak_w": 221.0
+      }
+    },
+    {
+      "target_len": 4096,
+      "workload_id": "prose_qa",
+      "workload_name": "Prose & QA",
+      "effort": "off",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 4078,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 65,
+        "spec_accepted": 62,
+        "spec_proposed": 455,
+        "ttft_ms": 296.33,
+        "decode_ms": 994.22,
+        "total_ms": 1397.14,
+        "mean_accept_len": 1.954,
+        "decode_tok_s": 127.7
+      },
+      "wall_ttft_ms": 306.04,
+      "wall_total_ms": 1407.86,
+      "text_preview": "The anthology's most striking feature is its insistence on cyclical recurrence across domains that, on the surface, have nothing in common. Maritime trade guilds, alpine rail tunne",
+      "pf_hw": {
+        "samples": 7,
+        "mean_aip": 43.714285714285715,
+        "peak_aip": 55.0,
+        "mean_w": 292.2857142857143,
+        "peak_w": 336.0
+      },
+      "dec_hw": {
+        "samples": 22,
+        "mean_aip": 28.363636363636363,
+        "peak_aip": 32.0,
+        "mean_w": 182.5909090909091,
+        "peak_w": 201.0
+      }
+    },
+    {
+      "target_len": 4096,
+      "workload_id": "doc_qa",
+      "workload_name": "Doc QA",
+      "effort": "off",
+      "check": "NEEDLE=PASS",
+      "stats": {
+        "finish_reason": "stop",
+        "prompt_tokens": 4089,
+        "cached_tokens": 0,
+        "completion_tokens": 73,
+        "spec_steps": 23,
+        "spec_accepted": 52,
+        "spec_proposed": 161,
+        "ttft_ms": 285.45,
+        "decode_ms": 359.84,
+        "total_ms": 751.08,
+        "mean_accept_len": 3.261,
+        "decode_tok_s": 200.1
+      },
+      "wall_ttft_ms": 295.06,
+      "wall_total_ms": 761.74,
+      "text_preview": "Based on the **[VERIFIED AUDIT BLOCK]** embedded in the specification:\n\n1. **Audit Verification Code:** ALPHA-7492-OMEGA\n2. **Escalation SLA Window:** 15 minutes\n3. **Failover Proc",
+      "pf_hw": {
+        "samples": 6,
+        "mean_aip": 44.333333333333336,
+        "peak_aip": 58.0,
+        "mean_w": 282.6666666666667,
+        "peak_w": 330.0
+      },
+      "dec_hw": {
+        "samples": 9,
+        "mean_aip": 21.444444444444443,
+        "peak_aip": 33.0,
+        "mean_w": 171.22222222222223,
+        "peak_w": 208.0
+      }
+    },
+    {
+      "target_len": 4096,
+      "workload_id": "math_logic",
+      "workload_name": "Math & Logic",
+      "effort": "high",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 4050,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 22,
+        "spec_accepted": 108,
+        "spec_proposed": 154,
+        "ttft_ms": 283.09,
+        "decode_ms": 342.43,
+        "total_ms": 729.41,
+        "mean_accept_len": 5.909,
+        "decode_tok_s": 370.9
+      },
+      "wall_ttft_ms": 292.16,
+      "wall_total_ms": 739.43,
+      "text_preview": "We need to compute total batches processed and total energy consumed.\n\nGiven: 8 accelerators. Each processes 12 batches per minute at 450 W during peak compute, 90 W idle. Job runs",
+      "pf_hw": {
+        "samples": 6,
+        "mean_aip": 44.166666666666664,
+        "peak_aip": 58.0,
+        "mean_w": 286.6666666666667,
+        "peak_w": 326.0
+      },
+      "dec_hw": {
+        "samples": 9,
+        "mean_aip": 23.11111111111111,
+        "peak_aip": 34.0,
+        "mean_w": 177.22222222222223,
+        "peak_w": 216.0
+      }
+    },
+    {
+      "target_len": 8192,
+      "workload_id": "general",
+      "workload_name": "General",
+      "effort": "off",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 8182,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 45,
+        "spec_accepted": 84,
+        "spec_proposed": 315,
+        "ttft_ms": 576.32,
+        "decode_ms": 684.8,
+        "total_ms": 1421.2,
+        "mean_accept_len": 2.867,
+        "decode_tok_s": 185.5
+      },
+      "wall_ttft_ms": 590.28,
+      "wall_total_ms": 1436.25,
+      "text_preview": "Based on the synthesis of the 122 field notes provided, here is the structured engineering brief. This document abstracts the specific domain data into universal operational princi",
+      "pf_hw": {
+        "samples": 11,
+        "mean_aip": 51.45454545454545,
+        "peak_aip": 62.0,
+        "mean_w": 290.90909090909093,
+        "peak_w": 361.0
+      },
+      "dec_hw": {
+        "samples": 16,
+        "mean_aip": 21.1875,
+        "peak_aip": 33.0,
+        "mean_w": 178.6875,
+        "peak_w": 270.0
+      }
+    },
+    {
+      "target_len": 8192,
+      "workload_id": "code",
+      "workload_name": "Code",
+      "effort": "off",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 8120,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 46,
+        "spec_accepted": 83,
+        "spec_proposed": 322,
+        "ttft_ms": 545.3,
+        "decode_ms": 711.96,
+        "total_ms": 1418.42,
+        "mean_accept_len": 2.804,
+        "decode_tok_s": 178.4
+      },
+      "wall_ttft_ms": 559.39,
+      "wall_total_ms": 1433.31,
+      "text_preview": "# Telemetry Pipeline \u2014 Clean Implementation\n\nLooking at the 66 copy-pasted modules, every function does the same thing with different constants. The real logic is:\n\n```\neffective_l",
+      "pf_hw": {
+        "samples": 10,
+        "mean_aip": 47.3,
+        "peak_aip": 60.0,
+        "mean_w": 340.7,
+        "peak_w": 378.0
+      },
+      "dec_hw": {
+        "samples": 18,
+        "mean_aip": 23.72222222222222,
+        "peak_aip": 33.0,
+        "mean_w": 182.61111111111111,
+        "peak_w": 275.0
+      }
+    },
+    {
+      "target_len": 8192,
+      "workload_id": "json",
+      "workload_name": "Structured JSON",
+      "effort": "off",
+      "check": "JSON=OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 8128,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 16,
+        "spec_accepted": 112,
+        "spec_proposed": 112,
+        "ttft_ms": 537.9,
+        "decode_ms": 245.12,
+        "total_ms": 944.18,
+        "mean_accept_len": 8.0,
+        "decode_tok_s": 518.1
+      },
+      "wall_ttft_ms": 551.23,
+      "wall_total_ms": 958.59,
+      "text_preview": "```json\n{\n  \"service\": \"telemetry-ingestor\",\n  \"version\": \"3.0.0\",\n  \"region\": \"us-west-2\",\n  \"replicas\": 12,\n  \"autoscaling\": {\n    \"enabled\": true,\n    \"min_replicas\": 4,\n    \"ma",
+      "pf_hw": {
+        "samples": 11,
+        "mean_aip": 48.54545454545455,
+        "peak_aip": 63.0,
+        "mean_w": 318.0,
+        "peak_w": 385.0
+      },
+      "dec_hw": {
+        "samples": 8,
+        "mean_aip": 16.375,
+        "peak_aip": 34.0,
+        "mean_w": 162.875,
+        "peak_w": 222.0
+      }
+    },
+    {
+      "target_len": 8192,
+      "workload_id": "prose_qa",
+      "workload_name": "Prose & QA",
+      "effort": "off",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 8135,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 60,
+        "spec_accepted": 67,
+        "spec_proposed": 420,
+        "ttft_ms": 562.75,
+        "decode_ms": 926.86,
+        "total_ms": 1647.98,
+        "mean_accept_len": 2.117,
+        "decode_tok_s": 137.0
+      },
+      "wall_ttft_ms": 576.58,
+      "wall_total_ms": 1662.65,
+      "text_preview": "This anthology, despite its apparent eclecticism, encodes a remarkably coherent argument about feedback loops in complex systems\u2014one that unfolds across three interlocking register",
+      "pf_hw": {
+        "samples": 11,
+        "mean_aip": 51.63636363636363,
+        "peak_aip": 63.0,
+        "mean_w": 311.09090909090907,
+        "peak_w": 360.0
+      },
+      "dec_hw": {
+        "samples": 22,
+        "mean_aip": 25.727272727272727,
+        "peak_aip": 32.0,
+        "mean_w": 180.36363636363637,
+        "peak_w": 233.0
+      }
+    },
+    {
+      "target_len": 8192,
+      "workload_id": "doc_qa",
+      "workload_name": "Doc QA",
+      "effort": "off",
+      "check": "NEEDLE=PASS",
+      "stats": {
+        "finish_reason": "stop",
+        "prompt_tokens": 8192,
+        "cached_tokens": 0,
+        "completion_tokens": 81,
+        "spec_steps": 21,
+        "spec_accepted": 62,
+        "spec_proposed": 147,
+        "ttft_ms": 528.83,
+        "decode_ms": 324.18,
+        "total_ms": 1043.36,
+        "mean_accept_len": 3.952,
+        "decode_tok_s": 246.8
+      },
+      "wall_ttft_ms": 543.41,
+      "wall_total_ms": 1058.99,
+      "text_preview": "Based on the **[VERIFIED AUDIT BLOCK]** embedded in the archival specification:\n\n1. **Audit Verification Code:** `ALPHA-7492-OMEGA`\n\n2. **Escalation SLA Window:** 15 minutes\n\n3. **",
+      "pf_hw": {
+        "samples": 11,
+        "mean_aip": 40.63636363636363,
+        "peak_aip": 57.0,
+        "mean_w": 288.8181818181818,
+        "peak_w": 378.0
+      },
+      "dec_hw": {
+        "samples": 11,
+        "mean_aip": 20.09090909090909,
+        "peak_aip": 33.0,
+        "mean_w": 169.45454545454547,
+        "peak_w": 234.0
+      }
+    },
+    {
+      "target_len": 8192,
+      "workload_id": "math_logic",
+      "workload_name": "Math & Logic",
+      "effort": "high",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 8155,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 33,
+        "spec_accepted": 100,
+        "spec_proposed": 231,
+        "ttft_ms": 550.14,
+        "decode_ms": 503.34,
+        "total_ms": 1282.51,
+        "mean_accept_len": 4.03,
+        "decode_tok_s": 252.3
+      },
+      "wall_ttft_ms": 563.21,
+      "wall_total_ms": 1296.44,
+      "text_preview": "We need to compute total batches processed and total energy consumed.\n\nGiven: 8 accelerators. Each processes 12 batches per minute at 450 W peak, 90 W idle. Job runs 40 minutes at ",
+      "pf_hw": {
+        "samples": 11,
+        "mean_aip": 50.27272727272727,
+        "peak_aip": 62.0,
+        "mean_w": 313.54545454545456,
+        "peak_w": 370.0
+      },
+      "dec_hw": {
+        "samples": 15,
+        "mean_aip": 19.133333333333333,
+        "peak_aip": 33.0,
+        "mean_w": 167.0,
+        "peak_w": 216.0
+      }
+    },
+    {
+      "target_len": 16384,
+      "workload_id": "general",
+      "workload_name": "General",
+      "effort": "off",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 16344,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 55,
+        "spec_accepted": 77,
+        "spec_proposed": 385,
+        "ttft_ms": 1198.76,
+        "decode_ms": 858.88,
+        "total_ms": 2332.72,
+        "mean_accept_len": 2.4,
+        "decode_tok_s": 147.9
+      },
+      "wall_ttft_ms": 1221.08,
+      "wall_total_ms": 2356.02,
+      "text_preview": "# Multi-Domain Systems Engineering Brief: Operational Principles from Cross-Disciplinary Field Notes\n\n## 1. Executive Summary\n\nThis brief synthesizes operational principles from 24",
+      "pf_hw": {
+        "samples": 24,
+        "mean_aip": 50.583333333333336,
+        "peak_aip": 64.0,
+        "mean_w": 308.1666666666667,
+        "peak_w": 382.0
+      },
+      "dec_hw": {
+        "samples": 23,
+        "mean_aip": 23.304347826086957,
+        "peak_aip": 34.0,
+        "mean_w": 169.8695652173913,
+        "peak_w": 204.0
+      }
+    },
+    {
+      "target_len": 16384,
+      "workload_id": "code",
+      "workload_name": "Code",
+      "effort": "off",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 16324,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 34,
+        "spec_accepted": 96,
+        "spec_proposed": 238,
+        "ttft_ms": 1201.78,
+        "decode_ms": 518.27,
+        "total_ms": 1961.94,
+        "mean_accept_len": 3.824,
+        "decode_tok_s": 245.0
+      },
+      "wall_ttft_ms": 1224.26,
+      "wall_total_ms": 1985.52,
+      "text_preview": "# Telemetry Pipeline \u2014 Typed Parser, Ring-Buffer Aggregator & Unit Assertions\n\n```python\n\"\"\"\ntelemetry_pipeline.py\n=====================\nSelf-contained Python 3.12 module providing",
+      "pf_hw": {
+        "samples": 25,
+        "mean_aip": 49.48,
+        "peak_aip": 65.0,
+        "mean_w": 309.24,
+        "peak_w": 389.0
+      },
+      "dec_hw": {
+        "samples": 15,
+        "mean_aip": 21.2,
+        "peak_aip": 33.0,
+        "mean_w": 162.0,
+        "peak_w": 200.0
+      }
+    },
+    {
+      "target_len": 16384,
+      "workload_id": "json",
+      "workload_name": "Structured JSON",
+      "effort": "off",
+      "check": "JSON=OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 16321,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 16,
+        "spec_accepted": 112,
+        "spec_proposed": 112,
+        "ttft_ms": 1185.28,
+        "decode_ms": 246.12,
+        "total_ms": 1664.47,
+        "mean_accept_len": 8.0,
+        "decode_tok_s": 516.0
+      },
+      "wall_ttft_ms": 1206.51,
+      "wall_total_ms": 1686.54,
+      "text_preview": "```json\n{\n  \"service\": \"telemetry-ingestor\",\n  \"version\": \"3.0.0\",\n  \"region\": \"us-west-2\",\n  \"replicas\": 12,\n  \"autoscaling\": {\n    \"enabled\": true,\n    \"min_replicas\": 4,\n    \"ma",
+      "pf_hw": {
+        "samples": 24,
+        "mean_aip": 47.875,
+        "peak_aip": 64.0,
+        "mean_w": 308.2916666666667,
+        "peak_w": 384.0
+      },
+      "dec_hw": {
+        "samples": 10,
+        "mean_aip": 16.3,
+        "peak_aip": 34.0,
+        "mean_w": 149.2,
+        "peak_w": 206.0
+      }
+    },
+    {
+      "target_len": 16384,
+      "workload_id": "prose_qa",
+      "workload_name": "Prose & QA",
+      "effort": "off",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 16370,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 64,
+        "spec_accepted": 64,
+        "spec_proposed": 448,
+        "ttft_ms": 1171.66,
+        "decode_ms": 987.23,
+        "total_ms": 2388.59,
+        "mean_accept_len": 2.0,
+        "decode_tok_s": 128.6
+      },
+      "wall_ttft_ms": 1193.76,
+      "wall_total_ms": 2411.06,
+      "text_preview": "## Feedback Loops in the Historical & Systems Anthology\n\nThe anthology reveals three interlocking feedback loops that recur across every chapter, each reinforcing the others in a s",
+      "pf_hw": {
+        "samples": 24,
+        "mean_aip": 51.25,
+        "peak_aip": 66.0,
+        "mean_w": 310.2083333333333,
+        "peak_w": 399.0
+      },
+      "dec_hw": {
+        "samples": 25,
+        "mean_aip": 23.92,
+        "peak_aip": 33.0,
+        "mean_w": 176.52,
+        "peak_w": 201.0
+      }
+    },
+    {
+      "target_len": 16384,
+      "workload_id": "doc_qa",
+      "workload_name": "Doc QA",
+      "effort": "off",
+      "check": "NEEDLE=PASS",
+      "stats": {
+        "finish_reason": "stop",
+        "prompt_tokens": 16354,
+        "cached_tokens": 0,
+        "completion_tokens": 76,
+        "spec_steps": 23,
+        "spec_accepted": 55,
+        "spec_proposed": 161,
+        "ttft_ms": 1187.5,
+        "decode_ms": 354.37,
+        "total_ms": 1850.06,
+        "mean_accept_len": 3.391,
+        "decode_tok_s": 211.6
+      },
+      "wall_ttft_ms": 1209.62,
+      "wall_total_ms": 1872.1,
+      "text_preview": "Based on the **VERIFIED AUDIT BLOCK** embedded in the specification:\n\n1. **Audit Verification Code:** `ALPHA-7492-OMEGA`\n\n2. **Escalation SLA Window:** 15 minutes\n\n3. **Failover Pr",
+      "pf_hw": {
+        "samples": 24,
+        "mean_aip": 49.125,
+        "peak_aip": 64.0,
+        "mean_w": 304.7916666666667,
+        "peak_w": 397.0
+      },
+      "dec_hw": {
+        "samples": 14,
+        "mean_aip": 15.928571428571429,
+        "peak_aip": 33.0,
+        "mean_w": 148.85714285714286,
+        "peak_w": 204.0
+      }
+    },
+    {
+      "target_len": 16384,
+      "workload_id": "math_logic",
+      "workload_name": "Math & Logic",
+      "effort": "high",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 16364,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 22,
+        "spec_accepted": 111,
+        "spec_proposed": 154,
+        "ttft_ms": 1189.91,
+        "decode_ms": 341.66,
+        "total_ms": 1816.5,
+        "mean_accept_len": 6.045,
+        "decode_tok_s": 371.7
+      },
+      "wall_ttft_ms": 1211.13,
+      "wall_total_ms": 1837.88,
+      "text_preview": "We need to compute total batches processed and total energy.\n\nGiven: 8 accelerators. Each processes 12 batches per minute at 450 W peak, 90 W idle. Job runs 40 minutes at 75% duty ",
+      "pf_hw": {
+        "samples": 25,
+        "mean_aip": 46.48,
+        "peak_aip": 64.0,
+        "mean_w": 306.68,
+        "peak_w": 400.0
+      },
+      "dec_hw": {
+        "samples": 12,
+        "mean_aip": 17.666666666666668,
+        "peak_aip": 33.0,
+        "mean_w": 145.83333333333334,
+        "peak_w": 203.0
+      }
+    },
+    {
+      "target_len": 32768,
+      "workload_id": "general",
+      "workload_name": "General",
+      "effort": "off",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 32742,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 50,
+        "spec_accepted": 79,
+        "spec_proposed": 350,
+        "ttft_ms": 2736.24,
+        "decode_ms": 773.68,
+        "total_ms": 3509.93,
+        "mean_accept_len": 2.58,
+        "decode_tok_s": 164.2
+      },
+      "wall_ttft_ms": 2779.85,
+      "wall_total_ms": 3554.39,
+      "text_preview": "# Multi-Domain Systems Engineering Brief: Cross-Domain Operational Synthesis\n\n**Date:** October 26, 2023\n**Subject:** Synthesis of Empirical Logs (Notes 1\u2013483) regarding Multi-Phys",
+      "pf_hw": {
+        "samples": 56,
+        "mean_aip": 47.55357142857143,
+        "peak_aip": 68.0,
+        "mean_w": 295.76785714285717,
+        "peak_w": 416.0
+      },
+      "dec_hw": {
+        "samples": 15,
+        "mean_aip": 31.6,
+        "peak_aip": 33.0,
+        "mean_w": 193.06666666666666,
+        "peak_w": 199.0
+      }
+    },
+    {
+      "target_len": 32768,
+      "workload_id": "code",
+      "workload_name": "Code",
+      "effort": "off",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 32749,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 51,
+        "spec_accepted": 82,
+        "spec_proposed": 357,
+        "ttft_ms": 2689.88,
+        "decode_ms": 782.08,
+        "total_ms": 3471.97,
+        "mean_accept_len": 2.608,
+        "decode_tok_s": 162.4
+      },
+      "wall_ttft_ms": 2729.25,
+      "wall_total_ms": 3511.83,
+      "text_preview": "# Telemetry Pipeline \u2014 Clean Implementation\n\nThe original codebase has 262 copy-pasted functions with a single hidden pattern. Here's the refactored module that captures that patte",
+      "pf_hw": {
+        "samples": 54,
+        "mean_aip": 45.629629629629626,
+        "peak_aip": 67.0,
+        "mean_w": 294.94444444444446,
+        "peak_w": 413.0
+      },
+      "dec_hw": {
+        "samples": 16,
+        "mean_aip": 32.6875,
+        "peak_aip": 37.0,
+        "mean_w": 197.3125,
+        "peak_w": 215.0
+      }
+    },
+    {
+      "target_len": 32768,
+      "workload_id": "json",
+      "workload_name": "Structured JSON",
+      "effort": "off",
+      "check": "JSON=OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 32763,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 16,
+        "spec_accepted": 112,
+        "spec_proposed": 112,
+        "ttft_ms": 2693.53,
+        "decode_ms": 247.92,
+        "total_ms": 2941.47,
+        "mean_accept_len": 8.0,
+        "decode_tok_s": 512.3
+      },
+      "wall_ttft_ms": 2730.42,
+      "wall_total_ms": 2979.53,
+      "text_preview": "```json\n{\n  \"service\": \"telemetry-ingestor\",\n  \"version\": \"3.0.0\",\n  \"region\": \"us-west-2\",\n  \"replicas\": 12,\n  \"autoscaling\": {\n    \"enabled\": true,\n    \"min_replicas\": 4,\n    \"ma",
+      "pf_hw": {
+        "samples": 55,
+        "mean_aip": 49.345454545454544,
+        "peak_aip": 68.0,
+        "mean_w": 300.0,
+        "peak_w": 405.0
+      },
+      "dec_hw": {
+        "samples": 5,
+        "mean_aip": 33.8,
+        "peak_aip": 35.0,
+        "mean_w": 203.6,
+        "peak_w": 207.0
+      }
+    },
+    {
+      "target_len": 32768,
+      "workload_id": "prose_qa",
+      "workload_name": "Prose & QA",
+      "effort": "off",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 32716,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 65,
+        "spec_accepted": 63,
+        "spec_proposed": 455,
+        "ttft_ms": 2684.5,
+        "decode_ms": 1010.88,
+        "total_ms": 3695.39,
+        "mean_accept_len": 1.969,
+        "decode_tok_s": 125.6
+      },
+      "wall_ttft_ms": 2722.69,
+      "wall_total_ms": 3734.56,
+      "text_preview": "# Feedback Loops in the Historical & Systems Anthology\n\nThe anthology's five thematic threads\u2014maritime trade, alpine rail, observatory networks, river basin compacts, and botanical",
+      "pf_hw": {
+        "samples": 52,
+        "mean_aip": 47.46153846153846,
+        "peak_aip": 66.0,
+        "mean_w": 295.28846153846155,
+        "peak_w": 410.0
+      },
+      "dec_hw": {
+        "samples": 20,
+        "mean_aip": 30.35,
+        "peak_aip": 33.0,
+        "mean_w": 194.2,
+        "peak_w": 200.0
+      }
+    },
+    {
+      "target_len": 32768,
+      "workload_id": "doc_qa",
+      "workload_name": "Doc QA",
+      "effort": "off",
+      "check": "NEEDLE=PASS",
+      "stats": {
+        "finish_reason": "stop",
+        "prompt_tokens": 32750,
+        "cached_tokens": 0,
+        "completion_tokens": 76,
+        "spec_steps": 21,
+        "spec_accepted": 57,
+        "spec_proposed": 147,
+        "ttft_ms": 2689.57,
+        "decode_ms": 328.45,
+        "total_ms": 3018.03,
+        "mean_accept_len": 3.714,
+        "decode_tok_s": 228.3
+      },
+      "wall_ttft_ms": 2727.01,
+      "wall_total_ms": 3055.81,
+      "text_preview": "Based on the **VERIFIED AUDIT BLOCK** embedded in the specification:\n\n1. **Audit Verification Code:** `ALPHA-7492-OMEGA`\n2. **Escalation SLA Window:** 15 minutes\n3. **Failover Proc",
+      "pf_hw": {
+        "samples": 55,
+        "mean_aip": 47.8,
+        "peak_aip": 68.0,
+        "mean_w": 302.8909090909091,
+        "peak_w": 407.0
+      },
+      "dec_hw": {
+        "samples": 6,
+        "mean_aip": 32.5,
+        "peak_aip": 34.0,
+        "mean_w": 199.33333333333334,
+        "peak_w": 207.0
+      }
+    },
+    {
+      "target_len": 32768,
+      "workload_id": "math_logic",
+      "workload_name": "Math & Logic",
+      "effort": "high",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 32725,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 29,
+        "spec_accepted": 101,
+        "spec_proposed": 203,
+        "ttft_ms": 2726.65,
+        "decode_ms": 445.83,
+        "total_ms": 3172.49,
+        "mean_accept_len": 4.483,
+        "decode_tok_s": 284.9
+      },
+      "wall_ttft_ms": 2763.1,
+      "wall_total_ms": 3209.83,
+      "text_preview": "We need to compute total batches processed and total energy.\n\nGiven: 8 accelerators. Each processes 12 batches per minute at 450 W peak, 90 W idle. Job runs 40 minutes at 75% duty ",
+      "pf_hw": {
+        "samples": 55,
+        "mean_aip": 48.89090909090909,
+        "peak_aip": 67.0,
+        "mean_w": 301.92727272727274,
+        "peak_w": 415.0
+      },
+      "dec_hw": {
+        "samples": 10,
+        "mean_aip": 28.9,
+        "peak_aip": 33.0,
+        "mean_w": 197.9,
+        "peak_w": 212.0
+      }
+    },
+    {
+      "target_len": 65536,
+      "workload_id": "general",
+      "workload_name": "General",
+      "effort": "off",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 65494,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 52,
+        "spec_accepted": 75,
+        "spec_proposed": 364,
+        "ttft_ms": 6342.24,
+        "decode_ms": 807.26,
+        "total_ms": 7149.51,
+        "mean_accept_len": 2.442,
+        "decode_tok_s": 157.3
+      },
+      "wall_ttft_ms": 6404.37,
+      "wall_total_ms": 7213.09,
+      "text_preview": "# Multi-Domain Systems Engineering Brief: Operational Principles from Empirical Field Logs\n\n## 1. Executive Summary\nThis brief synthesizes operational patterns observed across 962 ",
+      "pf_hw": {
+        "samples": 128,
+        "mean_aip": 46.953125,
+        "peak_aip": 69.0,
+        "mean_w": 287.703125,
+        "peak_w": 413.0
+      },
+      "dec_hw": {
+        "samples": 17,
+        "mean_aip": 28.176470588235293,
+        "peak_aip": 34.0,
+        "mean_w": 197.35294117647058,
+        "peak_w": 257.0
+      }
+    },
+    {
+      "target_len": 65536,
+      "workload_id": "code",
+      "workload_name": "Code",
+      "effort": "off",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 65468,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 42,
+        "spec_accepted": 85,
+        "spec_proposed": 294,
+        "ttft_ms": 6206.59,
+        "decode_ms": 646.21,
+        "total_ms": 6852.81,
+        "mean_accept_len": 3.024,
+        "decode_tok_s": 196.5
+      },
+      "wall_ttft_ms": 6268.6,
+      "wall_total_ms": 6915.1,
+      "text_preview": "# Telemetry Pipeline \u2014 Refactored Module\n\nThe original codebase contains **521 copy-pasted functions** that all do the same thing with slightly different magic numbers. Here is a c",
+      "pf_hw": {
+        "samples": 126,
+        "mean_aip": 47.38095238095238,
+        "peak_aip": 69.0,
+        "mean_w": 291.54761904761904,
+        "peak_w": 411.0
+      },
+      "dec_hw": {
+        "samples": 13,
+        "mean_aip": 32.38461538461539,
+        "peak_aip": 34.0,
+        "mean_w": 196.6153846153846,
+        "peak_w": 201.0
+      }
+    },
+    {
+      "target_len": 65536,
+      "workload_id": "json",
+      "workload_name": "Structured JSON",
+      "effort": "off",
+      "check": "JSON=OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 65515,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 16,
+        "spec_accepted": 111,
+        "spec_proposed": 112,
+        "ttft_ms": 6269.75,
+        "decode_ms": 248.67,
+        "total_ms": 6518.44,
+        "mean_accept_len": 7.938,
+        "decode_tok_s": 510.7
+      },
+      "wall_ttft_ms": 6328.96,
+      "wall_total_ms": 6578.71,
+      "text_preview": "```json\n{\n  \"service\": \"telemetry-ingestor\",\n  \"version\": \"3.0.0\",\n  \"region\": \"us-west-2\",\n  \"replicas\": 12,\n  \"autoscaling\": {\n    \"enabled\": true,\n    \"min_replicas\": 4,\n    \"ma",
+      "pf_hw": {
+        "samples": 126,
+        "mean_aip": 45.63492063492063,
+        "peak_aip": 68.0,
+        "mean_w": 285.9920634920635,
+        "peak_w": 417.0
+      },
+      "dec_hw": {
+        "samples": 5,
+        "mean_aip": 34.6,
+        "peak_aip": 41.0,
+        "mean_w": 207.8,
+        "peak_w": 229.0
+      }
+    },
+    {
+      "target_len": 65536,
+      "workload_id": "prose_qa",
+      "workload_name": "Prose & QA",
+      "effort": "off",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 65487,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 60,
+        "spec_accepted": 69,
+        "spec_proposed": 420,
+        "ttft_ms": 6301.21,
+        "decode_ms": 925.81,
+        "total_ms": 7227.04,
+        "mean_accept_len": 2.15,
+        "decode_tok_s": 137.2
+      },
+      "wall_ttft_ms": 6362.99,
+      "wall_total_ms": 7289.27,
+      "text_preview": "## Feedback Loops in Complex Systems: An Analysis of the Historical & Systems Anthology\n\nThe anthology reveals a deeply structured pattern of recursive variation across five themat",
+      "pf_hw": {
+        "samples": 124,
+        "mean_aip": 45.895161290322584,
+        "peak_aip": 68.0,
+        "mean_w": 289.5,
+        "peak_w": 411.0
+      },
+      "dec_hw": {
+        "samples": 19,
+        "mean_aip": 26.94736842105263,
+        "peak_aip": 33.0,
+        "mean_w": 195.47368421052633,
+        "peak_w": 205.0
+      }
+    },
+    {
+      "target_len": 65536,
+      "workload_id": "doc_qa",
+      "workload_name": "Doc QA",
+      "effort": "off",
+      "check": "NEEDLE=PASS",
+      "stats": {
+        "finish_reason": "stop",
+        "prompt_tokens": 65503,
+        "cached_tokens": 0,
+        "completion_tokens": 77,
+        "spec_steps": 25,
+        "spec_accepted": 54,
+        "spec_proposed": 175,
+        "ttft_ms": 6306.86,
+        "decode_ms": 388.6,
+        "total_ms": 6695.48,
+        "mean_accept_len": 3.16,
+        "decode_tok_s": 195.6
+      },
+      "wall_ttft_ms": 6367.01,
+      "wall_total_ms": 6756.31,
+      "text_preview": "Based on the **VERIFIED AUDIT BLOCK** embedded in the specification:\n\n1. **Audit Verification Code:** `ALPHA-7492-OMEGA`\n2. **Escalation SLA Window:** `15 minutes`\n3. **Failover Pr",
+      "pf_hw": {
+        "samples": 127,
+        "mean_aip": 47.173228346456696,
+        "peak_aip": 68.0,
+        "mean_w": 292.0236220472441,
+        "peak_w": 412.0
+      },
+      "dec_hw": {
+        "samples": 8,
+        "mean_aip": 33.5,
+        "peak_aip": 37.0,
+        "mean_w": 200.75,
+        "peak_w": 215.0
+      }
+    },
+    {
+      "target_len": 65536,
+      "workload_id": "math_logic",
+      "workload_name": "Math & Logic",
+      "effort": "high",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 65516,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 31,
+        "spec_accepted": 98,
+        "spec_proposed": 217,
+        "ttft_ms": 6521.93,
+        "decode_ms": 479.46,
+        "total_ms": 7001.4,
+        "mean_accept_len": 4.161,
+        "decode_tok_s": 264.9
+      },
+      "wall_ttft_ms": 6581.02,
+      "wall_total_ms": 7061.69,
+      "text_preview": "We need to compute total batches processed and total energy.\n\nGiven: 8 accelerators. Each processes 12 batches per minute at 450 W peak, 90 W idle. Job runs 40 minutes at 75% duty ",
+      "pf_hw": {
+        "samples": 131,
+        "mean_aip": 47.0,
+        "peak_aip": 68.0,
+        "mean_w": 290.9389312977099,
+        "peak_w": 414.0
+      },
+      "dec_hw": {
+        "samples": 10,
+        "mean_aip": 32.1,
+        "peak_aip": 35.0,
+        "mean_w": 194.4,
+        "peak_w": 200.0
+      }
+    },
+    {
+      "target_len": 131072,
+      "workload_id": "general",
+      "workload_name": "General",
+      "effort": "off",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 130863,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 56,
+        "spec_accepted": 71,
+        "spec_proposed": 392,
+        "ttft_ms": 14714.22,
+        "decode_ms": 867.17,
+        "total_ms": 15581.4,
+        "mean_accept_len": 2.268,
+        "decode_tok_s": 146.5
+      },
+      "wall_ttft_ms": 14805.46,
+      "wall_total_ms": 15673.6,
+      "text_preview": "# Multi-Domain Systems Engineering Brief: Operational Principles from Cross-Disciplinary Field Notes\n\n## 1. Executive Summary\n\nThis brief synthesizes structural patterns observed a",
+      "pf_hw": {
+        "samples": 294,
+        "mean_aip": 44.2891156462585,
+        "peak_aip": 68.0,
+        "mean_w": 273.20068027210885,
+        "peak_w": 418.0
+      },
+      "dec_hw": {
+        "samples": 17,
+        "mean_aip": 32.11764705882353,
+        "peak_aip": 34.0,
+        "mean_w": 195.23529411764707,
+        "peak_w": 206.0
+      }
+    },
+    {
+      "target_len": 131072,
+      "workload_id": "code",
+      "workload_name": "Code",
+      "effort": "off",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 130806,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 31,
+        "spec_accepted": 101,
+        "spec_proposed": 217,
+        "ttft_ms": 14268.51,
+        "decode_ms": 480.75,
+        "total_ms": 14749.27,
+        "mean_accept_len": 4.258,
+        "decode_tok_s": 264.2
+      },
+      "wall_ttft_ms": 14359.45,
+      "wall_total_ms": 14840.88,
+      "text_preview": "```python\n\"\"\"\ntelemetry_pipeline.py\n\nA self-contained Python 3.12 module that:\n  1. Defines a typed @dataclass for telemetry records.\n  2. Implements a ring-buffer aggregator with ",
+      "pf_hw": {
+        "samples": 287,
+        "mean_aip": 45.275261324041814,
+        "peak_aip": 69.0,
+        "mean_w": 278.1567944250871,
+        "peak_w": 417.0
+      },
+      "dec_hw": {
+        "samples": 10,
+        "mean_aip": 32.3,
+        "peak_aip": 34.0,
+        "mean_w": 197.4,
+        "peak_w": 202.0
+      }
+    },
+    {
+      "target_len": 131072,
+      "workload_id": "json",
+      "workload_name": "Structured JSON",
+      "effort": "off",
+      "check": "JSON=OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 130896,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 16,
+        "spec_accepted": 111,
+        "spec_proposed": 112,
+        "ttft_ms": 14342.32,
+        "decode_ms": 253.35,
+        "total_ms": 14595.68,
+        "mean_accept_len": 7.938,
+        "decode_tok_s": 501.3
+      },
+      "wall_ttft_ms": 14430.74,
+      "wall_total_ms": 14685.05,
+      "text_preview": "```json\n{\n  \"service\": \"telemetry-ingestor\",\n  \"version\": \"3.0.0\",\n  \"region\": \"us-west-2\",\n  \"replicas\": 12,\n  \"autoscaling\": {\n    \"enabled\": true,\n    \"min_replicas\": 4,\n    \"ma",
+      "pf_hw": {
+        "samples": 287,
+        "mean_aip": 43.926829268292686,
+        "peak_aip": 68.0,
+        "mean_w": 273.42508710801394,
+        "peak_w": 413.0
+      },
+      "dec_hw": {
+        "samples": 5,
+        "mean_aip": 33.2,
+        "peak_aip": 34.0,
+        "mean_w": 202.0,
+        "peak_w": 207.0
+      }
+    },
+    {
+      "target_len": 131072,
+      "workload_id": "prose_qa",
+      "workload_name": "Prose & QA",
+      "effort": "off",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 130897,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 49,
+        "spec_accepted": 78,
+        "spec_proposed": 343,
+        "ttft_ms": 14482.1,
+        "decode_ms": 763.34,
+        "total_ms": 15245.46,
+        "mean_accept_len": 2.592,
+        "decode_tok_s": 166.4
+      },
+      "wall_ttft_ms": 14574.09,
+      "wall_total_ms": 15338.26,
+      "text_preview": "# Feedback Loops in the Historical & Systems Anthology\n\nThe anthology's five recurring subject domains\u2014maritime trade guilds, alpine rail tunnels, observatory networks, river basin",
+      "pf_hw": {
+        "samples": 291,
+        "mean_aip": 44.59106529209622,
+        "peak_aip": 68.0,
+        "mean_w": 274.65635738831617,
+        "peak_w": 417.0
+      },
+      "dec_hw": {
+        "samples": 15,
+        "mean_aip": 32.0,
+        "peak_aip": 38.0,
+        "mean_w": 194.93333333333334,
+        "peak_w": 216.0
+      }
+    },
+    {
+      "target_len": 131072,
+      "workload_id": "doc_qa",
+      "workload_name": "Doc QA",
+      "effort": "off",
+      "check": "NEEDLE=PASS",
+      "stats": {
+        "finish_reason": "stop",
+        "prompt_tokens": 130870,
+        "cached_tokens": 0,
+        "completion_tokens": 104,
+        "spec_steps": 31,
+        "spec_accepted": 75,
+        "spec_proposed": 217,
+        "ttft_ms": 14739.35,
+        "decode_ms": 487.32,
+        "total_ms": 15226.68,
+        "mean_accept_len": 3.419,
+        "decode_tok_s": 211.4
+      },
+      "wall_ttft_ms": 14831.31,
+      "wall_total_ms": 15319.32,
+      "text_preview": "Based on the **[VERIFIED AUDIT BLOCK]** embedded within the specification (located between Note 961 and Note 962), here are the requested details:\n\n1.  **Audit Verification Code:**",
+      "pf_hw": {
+        "samples": 295,
+        "mean_aip": 44.13559322033898,
+        "peak_aip": 68.0,
+        "mean_w": 273.1254237288136,
+        "peak_w": 411.0
+      },
+      "dec_hw": {
+        "samples": 9,
+        "mean_aip": 28.88888888888889,
+        "peak_aip": 34.0,
+        "mean_w": 196.11111111111111,
+        "peak_w": 203.0
+      }
+    },
+    {
+      "target_len": 131072,
+      "workload_id": "math_logic",
+      "workload_name": "Math & Logic",
+      "effort": "high",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 130912,
+        "cached_tokens": 0,
+        "completion_tokens": 128,
+        "spec_steps": 31,
+        "spec_accepted": 100,
+        "spec_proposed": 217,
+        "ttft_ms": 15344.32,
+        "decode_ms": 481.98,
+        "total_ms": 15826.31,
+        "mean_accept_len": 4.226,
+        "decode_tok_s": 263.5
+      },
+      "wall_ttft_ms": 15434.07,
+      "wall_total_ms": 15917.01,
+      "text_preview": "The user wants a computation. Let me work through it.\n\n8 accelerators. Each processes 12 batches per minute at 450 W peak, 90 W idle.\n\nJob runs 40 minutes at 75% duty cycle across ",
+      "pf_hw": {
+        "samples": 309,
+        "mean_aip": 43.80906148867314,
+        "peak_aip": 69.0,
+        "mean_w": 269.4757281553398,
+        "peak_w": 414.0
+      },
+      "dec_hw": {
+        "samples": 10,
+        "mean_aip": 31.9,
+        "peak_aip": 33.0,
+        "mean_w": 194.2,
+        "peak_w": 201.0
+      }
+    }
+  ]
+}

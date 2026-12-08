@@ -1,0 +1,20 @@
+# Generated CMake builds, TPC-C kernel objects, MME descriptor dumps, packs, models, and golden binary tensors
+packs/
+models/
+direct/build/
+direct/build_*/
+direct/mme_descs/
+direct/mme_descs_*/
+kernels/build/
+kernels/build_*/
+reference/goldens/
+reference/dflash2_goldens/
+*.o
+*.a
+*.s
+*.bin
+*.ep4w
+*.log
+!logs/*.log
+__pycache__/
+*.pyc

@@ -1,0 +1,25 @@
+# Local weights, packs, and virtual environments
+packs/
+models/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Build artifacts & generated descriptors
+**/direct/build/
+**/direct/build_*/
+**/direct/mme_descs/
+**/direct/mme_descs_*/
+**/kernels/build/
+**/kernels/build_*/
+*.o
+*.a
+*.s
+*.bin
+*.ep4w
+*.safetensors
+*.log
+!bf16/logs/*.log

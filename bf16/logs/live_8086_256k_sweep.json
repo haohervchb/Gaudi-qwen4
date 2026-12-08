@@ -1,0 +1,396 @@
+{
+  "lengths": [
+    2000,
+    4000,
+    8000,
+    16000,
+    42000,
+    62000,
+    122000,
+    160000,
+    200000,
+    250000
+  ],
+  "records": [
+    {
+      "target_len": 2000,
+      "workload_id": "doc_qa",
+      "workload_name": "Doc QA",
+      "effort": "off",
+      "check": "NEEDLE=PASS",
+      "stats": {
+        "finish_reason": "stop",
+        "prompt_tokens": 1977,
+        "cached_tokens": 0,
+        "completion_tokens": 76,
+        "spec_steps": 16,
+        "spec_accepted": 62,
+        "spec_proposed": 112,
+        "ttft_ms": 195.88,
+        "decode_ms": 271.42,
+        "total_ms": 467.32,
+        "mean_accept_len": 4.875,
+        "decode_tok_s": 276.3
+      },
+      "wall_ttft_ms": 203.26,
+      "wall_total_ms": 475.58,
+      "text_preview": "## From the Verified Audit Block\n\n**(1) Audit Verification Code:**\n`ALPHA-7492-OMEGA`\n\n**(2) Escalation SLA Window:**\n15 minutes\n\n**(3) Failover Procedure (summary):**\nDrain in-fli",
+      "pf_hw": {
+        "samples": 3,
+        "mean_aip": 27.0,
+        "peak_aip": 52.0,
+        "mean_w": 256.0,
+        "peak_w": 312.0
+      },
+      "dec_hw": {
+        "samples": 6,
+        "mean_aip": 33.666666666666664,
+        "peak_aip": 40.0,
+        "mean_w": 201.33333333333334,
+        "peak_w": 227.0
+      }
+    },
+    {
+      "target_len": 4000,
+      "workload_id": "doc_qa",
+      "workload_name": "Doc QA",
+      "effort": "off",
+      "check": "NEEDLE=PASS",
+      "stats": {
+        "finish_reason": "stop",
+        "prompt_tokens": 3959,
+        "cached_tokens": 0,
+        "completion_tokens": 78,
+        "spec_steps": 17,
+        "spec_accepted": 63,
+        "spec_proposed": 119,
+        "ttft_ms": 254.89,
+        "decode_ms": 283.12,
+        "total_ms": 538.02,
+        "mean_accept_len": 4.706,
+        "decode_tok_s": 272.0
+      },
+      "wall_ttft_ms": 264.84,
+      "wall_total_ms": 548.89,
+      "text_preview": "Based on the **VERIFIED AUDIT BLOCK** embedded in the specification:\n\n1. **Audit Verification Code:** ALPHA-7492-OMEGA\n\n2. **Escalation SLA Window:** 15 minutes\n\n3. **Failover Proc",
+      "pf_hw": {
+        "samples": 5,
+        "mean_aip": 46.6,
+        "peak_aip": 60.0,
+        "mean_w": 302.2,
+        "peak_w": 368.0
+      },
+      "dec_hw": {
+        "samples": 6,
+        "mean_aip": 33.0,
+        "peak_aip": 41.0,
+        "mean_w": 198.66666666666666,
+        "peak_w": 228.0
+      }
+    },
+    {
+      "target_len": 8000,
+      "workload_id": "doc_qa",
+      "workload_name": "Doc QA",
+      "effort": "off",
+      "check": "NEEDLE=PASS",
+      "stats": {
+        "finish_reason": "stop",
+        "prompt_tokens": 7985,
+        "cached_tokens": 0,
+        "completion_tokens": 99,
+        "spec_steps": 24,
+        "spec_accepted": 77,
+        "spec_proposed": 168,
+        "ttft_ms": 493.33,
+        "decode_ms": 388.77,
+        "total_ms": 882.11,
+        "mean_accept_len": 4.208,
+        "decode_tok_s": 252.1
+      },
+      "wall_ttft_ms": 507.47,
+      "wall_total_ms": 897.18,
+      "text_preview": "## Verified Audit Information\n\n**(1) Audit Verification Code:**\n`ALPHA-7492-OMEGA`\n\n**(2) Escalation SLA Window:**\n`15 minutes`\n\n**(3) Failover Procedure (Summary):**\nThe procedure",
+      "pf_hw": {
+        "samples": 10,
+        "mean_aip": 48.9,
+        "peak_aip": 65.0,
+        "mean_w": 311.4,
+        "peak_w": 385.0
+      },
+      "dec_hw": {
+        "samples": 8,
+        "mean_aip": 27.875,
+        "peak_aip": 33.0,
+        "mean_w": 205.375,
+        "peak_w": 280.0
+      }
+    },
+    {
+      "target_len": 16000,
+      "workload_id": "doc_qa",
+      "workload_name": "Doc QA",
+      "effort": "off",
+      "check": "NEEDLE=PASS",
+      "stats": {
+        "finish_reason": "stop",
+        "prompt_tokens": 15949,
+        "cached_tokens": 0,
+        "completion_tokens": 76,
+        "spec_steps": 21,
+        "spec_accepted": 57,
+        "spec_proposed": 147,
+        "ttft_ms": 1086.95,
+        "decode_ms": 335.45,
+        "total_ms": 1422.43,
+        "mean_accept_len": 3.714,
+        "decode_tok_s": 223.6
+      },
+      "wall_ttft_ms": 1121.14,
+      "wall_total_ms": 1457.11,
+      "text_preview": "Based on the **[VERIFIED AUDIT BLOCK]** embedded in the specification:\n\n1. **Audit Verification Code:** `ALPHA-7492-OMEGA`\n\n2. **Escalation SLA Window:** 15 minutes\n\n3. **Failover ",
+      "pf_hw": {
+        "samples": 22,
+        "mean_aip": 51.22727272727273,
+        "peak_aip": 71.0,
+        "mean_w": 325.6363636363636,
+        "peak_w": 421.0
+      },
+      "dec_hw": {
+        "samples": 7,
+        "mean_aip": 22.857142857142858,
+        "peak_aip": 33.0,
+        "mean_w": 197.85714285714286,
+        "peak_w": 222.0
+      }
+    },
+    {
+      "target_len": 42000,
+      "workload_id": "doc_qa",
+      "workload_name": "Doc QA",
+      "effort": "off",
+      "check": "NEEDLE=PASS",
+      "stats": {
+        "finish_reason": "stop",
+        "prompt_tokens": 42000,
+        "cached_tokens": 0,
+        "completion_tokens": 76,
+        "spec_steps": 24,
+        "spec_accepted": 54,
+        "spec_proposed": 168,
+        "ttft_ms": 3553.78,
+        "decode_ms": 395.78,
+        "total_ms": 3949.58,
+        "mean_accept_len": 3.25,
+        "decode_tok_s": 189.5
+      },
+      "wall_ttft_ms": 3602.5,
+      "wall_total_ms": 4000.08,
+      "text_preview": "Based on the **VERIFIED AUDIT BLOCK** embedded in the specification:\n\n1. **Audit Verification Code:** `ALPHA-7492-OMEGA`\n\n2. **Escalation SLA Window:** 15 minutes\n\n3. **Failover Pr",
+      "pf_hw": {
+        "samples": 72,
+        "mean_aip": 47.34722222222222,
+        "peak_aip": 70.0,
+        "mean_w": 295.05555555555554,
+        "peak_w": 413.0
+      },
+      "dec_hw": {
+        "samples": 8,
+        "mean_aip": 32.75,
+        "peak_aip": 37.0,
+        "mean_w": 207.25,
+        "peak_w": 277.0
+      }
+    },
+    {
+      "target_len": 62000,
+      "workload_id": "doc_qa",
+      "workload_name": "Doc QA",
+      "effort": "off",
+      "check": "NEEDLE=PASS",
+      "stats": {
+        "finish_reason": "stop",
+        "prompt_tokens": 61981,
+        "cached_tokens": 0,
+        "completion_tokens": 73,
+        "spec_steps": 23,
+        "spec_accepted": 52,
+        "spec_proposed": 161,
+        "ttft_ms": 5738.95,
+        "decode_ms": 363.11,
+        "total_ms": 6102.08,
+        "mean_accept_len": 3.261,
+        "decode_tok_s": 198.3
+      },
+      "wall_ttft_ms": 5798.9,
+      "wall_total_ms": 6162.64,
+      "text_preview": "Based on the **VERIFIED AUDIT BLOCK** embedded in the specification:\n\n1. **Audit Verification Code:** ALPHA-7492-OMEGA\n\n2. **Escalation SLA Window:** 15 minutes\n\n3. **Failover Proc",
+      "pf_hw": {
+        "samples": 113,
+        "mean_aip": 47.230088495575224,
+        "peak_aip": 71.0,
+        "mean_w": 293.91150442477874,
+        "peak_w": 425.0
+      },
+      "dec_hw": {
+        "samples": 8,
+        "mean_aip": 27.875,
+        "peak_aip": 34.0,
+        "mean_w": 204.25,
+        "peak_w": 276.0
+      }
+    },
+    {
+      "target_len": 122000,
+      "workload_id": "doc_qa",
+      "workload_name": "Doc QA",
+      "effort": "off",
+      "check": "NEEDLE=PASS",
+      "stats": {
+        "finish_reason": "stop",
+        "prompt_tokens": 121977,
+        "cached_tokens": 0,
+        "completion_tokens": 73,
+        "spec_steps": 22,
+        "spec_accepted": 53,
+        "spec_proposed": 154,
+        "ttft_ms": 13287.65,
+        "decode_ms": 367.12,
+        "total_ms": 13654.78,
+        "mean_accept_len": 3.409,
+        "decode_tok_s": 196.1
+      },
+      "wall_ttft_ms": 13378.27,
+      "wall_total_ms": 13746.02,
+      "text_preview": "Based on the **VERIFIED AUDIT BLOCK** embedded in the specification:\n\n1. **Audit Verification Code:** ALPHA-7492-OMEGA\n2. **Escalation SLA Window:** 15 minutes\n3. **Failover Proced",
+      "pf_hw": {
+        "samples": 267,
+        "mean_aip": 45.13483146067416,
+        "peak_aip": 71.0,
+        "mean_w": 280.53932584269666,
+        "peak_w": 434.0
+      },
+      "dec_hw": {
+        "samples": 8,
+        "mean_aip": 27.375,
+        "peak_aip": 33.0,
+        "mean_w": 189.625,
+        "peak_w": 199.0
+      }
+    },
+    {
+      "target_len": 160000,
+      "workload_id": "doc_qa",
+      "workload_name": "Doc QA",
+      "effort": "off",
+      "check": "NEEDLE=PASS",
+      "stats": {
+        "finish_reason": "stop",
+        "prompt_tokens": 159930,
+        "cached_tokens": 0,
+        "completion_tokens": 74,
+        "spec_steps": 26,
+        "spec_accepted": 50,
+        "spec_proposed": 182,
+        "ttft_ms": 18641.19,
+        "decode_ms": 423.65,
+        "total_ms": 19064.86,
+        "mean_accept_len": 2.923,
+        "decode_tok_s": 172.3
+      },
+      "wall_ttft_ms": 18744.58,
+      "wall_total_ms": 19168.93,
+      "text_preview": "Based on the **VERIFIED AUDIT BLOCK** embedded in the specification:\n\n1. **Audit Verification Code:** ALPHA-7492-OMEGA\n\n2. **Escalation SLA Window:** 15 minutes\n\n3. **Failover Proc",
+      "pf_hw": {
+        "samples": 372,
+        "mean_aip": 43.325268817204304,
+        "peak_aip": 71.0,
+        "mean_w": 271.5430107526882,
+        "peak_w": 437.0
+      },
+      "dec_hw": {
+        "samples": 9,
+        "mean_aip": 32.888888888888886,
+        "peak_aip": 37.0,
+        "mean_w": 198.11111111111111,
+        "peak_w": 209.0
+      }
+    },
+    {
+      "target_len": 200000,
+      "workload_id": "doc_qa",
+      "workload_name": "Doc QA",
+      "effort": "off",
+      "check": "NEEDLE=PASS",
+      "stats": {
+        "finish_reason": "stop",
+        "prompt_tokens": 199989,
+        "cached_tokens": 0,
+        "completion_tokens": 73,
+        "spec_steps": 24,
+        "spec_accepted": 51,
+        "spec_proposed": 168,
+        "ttft_ms": 24588.72,
+        "decode_ms": 387.82,
+        "total_ms": 24976.55,
+        "mean_accept_len": 3.125,
+        "decode_tok_s": 185.7
+      },
+      "wall_ttft_ms": 24707.66,
+      "wall_total_ms": 25096.23,
+      "text_preview": "Based on the **VERIFIED AUDIT BLOCK** embedded in the specification:\n\n1. **Audit Verification Code:** ALPHA-7492-OMEGA\n2. **Escalation SLA Window:** 15 minutes\n3. **Failover Proced",
+      "pf_hw": {
+        "samples": 492,
+        "mean_aip": 42.44512195121951,
+        "peak_aip": 72.0,
+        "mean_w": 263.9491869918699,
+        "peak_w": 433.0
+      },
+      "dec_hw": {
+        "samples": 9,
+        "mean_aip": 32.888888888888886,
+        "peak_aip": 38.0,
+        "mean_w": 195.44444444444446,
+        "peak_w": 200.0
+      }
+    },
+    {
+      "target_len": 250000,
+      "workload_id": "doc_qa",
+      "workload_name": "Doc QA",
+      "effort": "off",
+      "check": "NEEDLE=PASS",
+      "stats": {
+        "finish_reason": "stop",
+        "prompt_tokens": 249987,
+        "cached_tokens": 0,
+        "completion_tokens": 85,
+        "spec_steps": 23,
+        "spec_accepted": 64,
+        "spec_proposed": 161,
+        "ttft_ms": 32150.1,
+        "decode_ms": 380.19,
+        "total_ms": 32530.31,
+        "mean_accept_len": 3.783,
+        "decode_tok_s": 220.9
+      },
+      "wall_ttft_ms": 32293.1,
+      "wall_total_ms": 32674.25,
+      "text_preview": "Based on the **[VERIFIED AUDIT BLOCK]** contained within the specification:\n\n1.  **Audit Verification Code:** ALPHA-7492-OMEGA\n2.  **Escalation SLA Window:** 15 minutes\n3.  **Failo",
+      "pf_hw": {
+        "samples": 644,
+        "mean_aip": 41.71583850931677,
+        "peak_aip": 72.0,
+        "mean_w": 261.6692546583851,
+        "peak_w": 438.0
+      },
+      "dec_hw": {
+        "samples": 7,
+        "mean_aip": 31.714285714285715,
+        "peak_aip": 33.0,
+        "mean_w": 192.28571428571428,
+        "peak_w": 197.0
+      }
+    }
+  ]
+}

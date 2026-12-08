@@ -1,0 +1,92 @@
+#!/usr/bin/env python3
+"""Build & strictly verify all 5 Warroom GDN Prefill v3 (Chunkwise-256, 100% SRAM @ R=512)
+Gaudi2 TPC ELFs into kernels/build_warroom_gdn/.
+
+NEVER modifies kernels/build/, build_gdnv2_turbo/, build_paged64/, build_batch8/, or build_turbo_v2/!
+Verifies ALL 5 ELFs: small_vlm == 0, .text < 32,768 B, march == 4 (gaudi2), exact SRF count = 4,
+main@0x0, UND == 0, -Wall -Werror, atomic rename.
+"""
+import os
+import re
+import subprocess
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+INC_EP4 = Path(__file__).resolve().parent.parent / "runtime"
+OUT_DIR = ROOT / "build_warroom_gdn"
+TPC_CLANG = "/opt/habanalabs/bin/tpc-clang"
+
+TARGETS = [
+    ("qwen4_gdn_pf_v3_ab_gcum.o",   ["-DQ4_GDNV3_MODE_MASK=0x10"], 0, 4, 32768),
+    ("qwen4_gdn_pf_v3_conv_l2.o",   ["-DQ4_GDNV3_MODE_MASK=0x01"], 0, 4, 32768),
+    ("qwen4_gdn_pf_v3_tril32.o",    ["-DQ4_GDNV3_MODE_MASK=0x02"], 0, 4, 32768),
+    ("qwen4_gdn_pf_v3_pack_prep.o", ["-DQ4_GDNV3_MODE_MASK=0x04"], 0, 4, 32768),
+    ("qwen4_gdn_pf_v3_comb.o",      ["-DQ4_GDNV3_MODE_MASK=0x08"], 0, 4, 32768),
+]
+
+
+def verify_elf(path: Path, exp_svlm: int, exp_srfs: int, max_text: int):
+    sec_out = subprocess.check_output(["readelf", "-SW", str(path)], text=True)
+    m_txt = re.search(r"\.text\s+PROGBITS\s+[0-9a-f]+\s+[0-9a-f]+\s+([0-9a-f]+)", sec_out)
+    assert m_txt, f"Missing .text in {path}"
+    text_sz = int(m_txt.group(1), 16)
+    assert 0 < text_sz < max_text, f".text={text_sz} >= {max_text} in {path}"
+
+    hex_out = subprocess.check_output(["readelf", "-x", ".tpc_metadata", str(path)], text=True)
+    md = bytearray()
+    for line in hex_out.splitlines():
+        m = re.match(r"\s*0x[0-9a-f]+\s+((?:[0-9a-f]{8}\s+){1,4})", line)
+        if m:
+            for w in m.group(1).split():
+                md.extend(bytes.fromhex(w))
+    assert len(md) >= 16, f"Short .tpc_metadata ({len(md)} B) in {path}"
+    small_vlm, march, srfs = md[4], md[8], md[12]
+    assert small_vlm == exp_svlm, f"small_vlm={small_vlm} != {exp_svlm} in {path}"
+    assert march == 4, f"march={march} != 4 (gaudi2) in {path}"
+    assert srfs == exp_srfs, f"srfs={srfs} != {exp_srfs} in {path}"
+
+    sym_out = subprocess.check_output(["readelf", "-sW", str(path)], text=True)
+    main_ok = False
+    und_cnt = 0
+    for line in sym_out.splitlines():
+        parts = line.split()
+        if len(parts) >= 8 and parts[0].endswith(":"):
+            val, ndx, name = parts[1], parts[6], parts[7]
+            if name == "main" and int(val, 16) == 0:
+                main_ok = True
+            if ndx == "UND" and parts[4] != "LOCAL":
+                und_cnt += 1
+    assert main_ok, f"main not at 0x0 in {path}"
+    assert und_cnt == 0, f"Found {und_cnt} UND symbols in {path}"
+    return text_sz, small_vlm, march, srfs
+
+
+def main():
+    OUT_DIR.mkdir(parents=True, exist_ok=True)
+    src = ROOT / "qwen4_gdn_pf_v3.c"
+    print(f"Building Warroom GDN Prefill v3 ELFs (ALL small_vlm=0, .text < 32 KiB) -> {OUT_DIR}/")
+    for obj_name, flags, exp_svlm, exp_srfs, max_text in TARGETS:
+        dst = OUT_DIR / obj_name
+        with tempfile.NamedTemporaryFile(dir=OUT_DIR, prefix=f".tmp_{obj_name}_", suffix=".o", delete=False) as tf:
+            tmp = Path(tf.name)
+        try:
+            cmd = [
+                TPC_CLANG, "-O2", "-march=gaudi2", "-Wall", "-Werror",
+                f"-I{INC_EP4}", f"-I{ROOT}",
+                *flags,
+                "-c", str(src), "-o", str(tmp),
+            ]
+            subprocess.run(cmd, check=True)
+            text_sz, svlm, march, srfs = verify_elf(tmp, exp_svlm, exp_srfs, max_text)
+            os.replace(tmp, dst)
+            print(f"  [PASS] {obj_name:30s} .text={text_sz:5d} B ({text_sz/1024:5.2f} KiB)  "
+                  f"small_vlm={svlm}  march={march}  srfs={srfs}  main@0x0  UND=0")
+        except Exception:
+            if tmp.exists():
+                tmp.unlink()
+            raise
+
+
+if __name__ == "__main__":
+    main()

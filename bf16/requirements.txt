@@ -1,0 +1,10 @@
+# OpenAI SSE Gateway (zero-torch runtime!)
+fastapi>=0.110.0
+uvicorn>=0.27.0
+tiktoken>=0.7.0
+pydantic>=2.0.0
+numpy>=1.24.0
+
+# Offline weight packing (bf16/pack/*.py only; NOT imported at serving time)
+safetensors>=0.4.0
+torch>=2.1.0

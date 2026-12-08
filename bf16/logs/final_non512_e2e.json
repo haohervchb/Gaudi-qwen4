@@ -1,0 +1,237 @@
+{
+  "lengths": [
+    1000,
+    6000,
+    41000
+  ],
+  "records": [
+    {
+      "target_len": 1000,
+      "workload_id": "general",
+      "workload_name": "General",
+      "effort": "off",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 976,
+        "cached_tokens": 0,
+        "completion_tokens": 64,
+        "spec_steps": 25,
+        "spec_accepted": 38,
+        "spec_proposed": 175,
+        "ttft_ms": 116.02,
+        "decode_ms": 363.12,
+        "total_ms": 533.82,
+        "mean_accept_len": 2.52,
+        "decode_tok_s": 173.5
+      },
+      "wall_ttft_ms": 121.82,
+      "wall_total_ms": 540.01,
+      "text_preview": "Based on the empirical data provided in Notes 1 through 14, the following engineering brief synthesizes cross-domain operational principles. Despite the vast differences in subject",
+      "pf_hw": {
+        "samples": 1,
+        "mean_aip": 44.0,
+        "peak_aip": 44.0,
+        "mean_w": 275.0,
+        "peak_w": 275.0
+      },
+      "dec_hw": {
+        "samples": 9,
+        "mean_aip": 30.88888888888889,
+        "peak_aip": 46.0,
+        "mean_w": 199.0,
+        "peak_w": 282.0
+      }
+    },
+    {
+      "target_len": 1000,
+      "workload_id": "doc_qa",
+      "workload_name": "Doc QA",
+      "effort": "off",
+      "check": "NEEDLE=PASS",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 988,
+        "cached_tokens": 0,
+        "completion_tokens": 64,
+        "spec_steps": 11,
+        "spec_accepted": 57,
+        "spec_proposed": 77,
+        "ttft_ms": 105.87,
+        "decode_ms": 166.03,
+        "total_ms": 332.36,
+        "mean_accept_len": 6.182,
+        "decode_tok_s": 379.4
+      },
+      "wall_ttft_ms": 112.44,
+      "wall_total_ms": 339.29,
+      "text_preview": "Based on the **VERIFIED AUDIT BLOCK** embedded in the specification:\n\n1. **Audit Verification Code:** `ALPHA-7492-OMEGA`\n\n2. **Escalation SLA Window:** 15 minutes\n\n3. **Failover Pr",
+      "pf_hw": {
+        "samples": 2,
+        "mean_aip": 35.5,
+        "peak_aip": 46.0,
+        "mean_w": 234.0,
+        "peak_w": 275.0
+      },
+      "dec_hw": {
+        "samples": 5,
+        "mean_aip": 20.2,
+        "peak_aip": 35.0,
+        "mean_w": 178.8,
+        "peak_w": 204.0
+      }
+    },
+    {
+      "target_len": 6000,
+      "workload_id": "general",
+      "workload_name": "General",
+      "effort": "off",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 5948,
+        "cached_tokens": 0,
+        "completion_tokens": 64,
+        "spec_steps": 19,
+        "spec_accepted": 45,
+        "spec_proposed": 133,
+        "ttft_ms": 412.52,
+        "decode_ms": 287.69,
+        "total_ms": 826.12,
+        "mean_accept_len": 3.368,
+        "decode_tok_s": 219.0
+      },
+      "wall_ttft_ms": 424.06,
+      "wall_total_ms": 838.5,
+      "text_preview": "# Multi-Domain Systems Engineering Brief\n## Cross-Domain Operational Principles: Measurement Stability, Failure Modes, and Calibration Discipline\n\n**Source:** 89 field notes spanni",
+      "pf_hw": {
+        "samples": 9,
+        "mean_aip": 48.22222222222222,
+        "peak_aip": 57.0,
+        "mean_w": 285.8888888888889,
+        "peak_w": 374.0
+      },
+      "dec_hw": {
+        "samples": 8,
+        "mean_aip": 23.0,
+        "peak_aip": 33.0,
+        "mean_w": 167.125,
+        "peak_w": 202.0
+      }
+    },
+    {
+      "target_len": 6000,
+      "workload_id": "doc_qa",
+      "workload_name": "Doc QA",
+      "effort": "off",
+      "check": "NEEDLE=PASS",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 5959,
+        "cached_tokens": 0,
+        "completion_tokens": 64,
+        "spec_steps": 18,
+        "spec_accepted": 45,
+        "spec_proposed": 126,
+        "ttft_ms": 405.73,
+        "decode_ms": 282.47,
+        "total_ms": 821.34,
+        "mean_accept_len": 3.5,
+        "decode_tok_s": 223.0
+      },
+      "wall_ttft_ms": 417.4,
+      "wall_total_ms": 834.16,
+      "text_preview": "Based on the **VERIFIED AUDIT BLOCK** embedded in the specification:\n\n1. **Audit Verification Code:** `ALPHA-7492-OMEGA`\n\n2. **Escalation SLA Window:** 15 minutes\n\n3. **Failover Pr",
+      "pf_hw": {
+        "samples": 8,
+        "mean_aip": 48.75,
+        "peak_aip": 61.0,
+        "mean_w": 298.75,
+        "peak_w": 364.0
+      },
+      "dec_hw": {
+        "samples": 9,
+        "mean_aip": 26.333333333333332,
+        "peak_aip": 53.0,
+        "mean_w": 180.33333333333334,
+        "peak_w": 287.0
+      }
+    },
+    {
+      "target_len": 41000,
+      "workload_id": "general",
+      "workload_name": "General",
+      "effort": "off",
+      "check": "OK",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 40968,
+        "cached_tokens": 0,
+        "completion_tokens": 64,
+        "spec_steps": 25,
+        "spec_accepted": 38,
+        "spec_proposed": 175,
+        "ttft_ms": 3549.82,
+        "decode_ms": 373.33,
+        "total_ms": 3923.16,
+        "mean_accept_len": 2.52,
+        "decode_tok_s": 168.8
+      },
+      "wall_ttft_ms": 3594.37,
+      "wall_total_ms": 3969.67,
+      "text_preview": "# Multi-Domain Systems Engineering Brief: Operational Principles from Cross-Disciplinary Field Logs\n\n## 1. Executive Summary\nThis brief synthesizes operational patterns observed ac",
+      "pf_hw": {
+        "samples": 72,
+        "mean_aip": 49.09722222222222,
+        "peak_aip": 68.0,
+        "mean_w": 304.125,
+        "peak_w": 412.0
+      },
+      "dec_hw": {
+        "samples": 8,
+        "mean_aip": 25.375,
+        "peak_aip": 39.0,
+        "mean_w": 199.625,
+        "peak_w": 219.0
+      }
+    },
+    {
+      "target_len": 41000,
+      "workload_id": "doc_qa",
+      "workload_name": "Doc QA",
+      "effort": "off",
+      "check": "NEEDLE=PASS",
+      "stats": {
+        "finish_reason": "length",
+        "prompt_tokens": 40982,
+        "cached_tokens": 0,
+        "completion_tokens": 64,
+        "spec_steps": 17,
+        "spec_accepted": 47,
+        "spec_proposed": 119,
+        "ttft_ms": 3538.93,
+        "decode_ms": 269.49,
+        "total_ms": 3808.43,
+        "mean_accept_len": 3.765,
+        "decode_tok_s": 233.8
+      },
+      "wall_ttft_ms": 3583.26,
+      "wall_total_ms": 3853.72,
+      "text_preview": "Based on the **VERIFIED AUDIT BLOCK** embedded in the specification:\n\n1. **Audit Verification Code:** ALPHA-7492-OMEGA\n2. **Escalation SLA Window:** 15 minutes\n3. **Failover Proced",
+      "pf_hw": {
+        "samples": 70,
+        "mean_aip": 47.857142857142854,
+        "peak_aip": 68.0,
+        "mean_w": 295.7857142857143,
+        "peak_w": 415.0
+      },
+      "dec_hw": {
+        "samples": 5,
+        "mean_aip": 32.0,
+        "peak_aip": 34.0,
+        "mean_w": 194.2,
+        "peak_w": 204.0
+      }
+    }
+  ]
+}
